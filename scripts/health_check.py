@@ -22,6 +22,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
@@ -133,6 +134,18 @@ def main():
                 tpage = os.path.basename(path) if path else page
                 if tpage in parsed and url.fragment not in parsed[tpage][0].ids:
                     errors.append(f"{page}: broken anchor '{ref}'")
+        # assets referenced from CSS url(), JS string literals and absolute haltfire.com URLs
+        for ref in set(re.findall(r"url\(\s*['\"]?([^'\")]+)", src)) | set(re.findall(r"['\"]((?:img|docs|fonts)/[^'\"\s>]+)['\"]", src)) \
+                | set(m.replace(SITE + "/", "") for m in re.findall(re.escape(SITE) + r"/(?:img|docs|fonts)/[^'\"\s<>)]+", src)):
+            if ref.startswith(("http", "data:", "#")):
+                if any(h in ref for h in LEGACY_HOSTS):
+                    errors.append(f"{page}: hot-linked legacy asset {ref}")
+                continue
+            path = urllib.parse.unquote(urllib.parse.urlparse(ref).path).lstrip("/")
+            if path and not os.path.exists(os.path.join(ROOT, path)):
+                errors.append(f"{page}: missing local file '{ref}' (CSS/JS/absolute URL)")
+            elif path:
+                local_assets.add(os.path.normpath(path))
         # metadata
         if page in REDIRECT_STUBS:
             continue
