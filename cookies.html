@@ -31,11 +31,12 @@
 --max:1200px;
 --ease:cubic-bezier(.25,.46,.45,.94);
 }
-html{scroll-behavior:smooth;font-size:15px}
+html{scroll-padding-top:110px;scroll-behavior:smooth;font-size:15px}
 body{font-family:var(--body);background:#0a0a0a;color:rgba(255,255,255,.82);line-height:1.9;overflow-x:hidden}
 a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
 :where(img[width][height]){width:auto;height:auto}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
 button{cursor:pointer}
 
 /* ===== ANIMATIONS ===== */
@@ -419,7 +420,7 @@ footer{background:#050505;padding:72px 0 0;color:#fff}
 .faq-icon{width:24px;height:24px;border:1px solid rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;transition:all .3s;color:#fff}
 .faq-item.open .faq-icon{background:var(--green);border-color:var(--green);color:#fff;transform:rotate(45deg)}
 .faq-a{font-size:14px;color:var(--muted);line-height:1.85;max-height:0;overflow:hidden;transition:max-height .45s var(--ease),padding .35s}
-.faq-item.open .faq-a{max-height:200px;padding-bottom:20px}
+.faq-item.open .faq-a{max-height:480px;padding-bottom:20px}
 
 /* ===== SPLIT COMPARISON ===== */
 .vs-split{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
@@ -873,7 +874,7 @@ customerservice@haltfire.com
 <!-- NAV -->
 <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
 <div class="nav-inner">
-<a href="index.html" class="nav-logo" onclick="window.location='index.html'" aria-label="HALT Fire Home">
+<a href="index.html" class="nav-logo" aria-label="HALT Fire Home">
 <img src="img/halt-fire-logo.webp" width="1982" height="1154" alt="HALT Fire - Non-Toxic Fire Suppression">
 </a>
 <ul class="nav-links" role="list">
@@ -887,7 +888,7 @@ customerservice@haltfire.com
 <li><a href="contact.html" id="nav-contact">Contact</a></li>
 </ul>
 <div class="nav-ctas">
-<a href="firedept.html" onclick="window.location='firedept.html';setTimeout(()=>{const f=document.querySelector('#page-firedept .contact-sec');if(f)f.scrollIntoView({behavior:'smooth'})},400)" class="btn-og" style="font-size:10px;letter-spacing:1px;white-space:nowrap">Fire Dept Sales</a>
+<a href="firedept.html#fd-contact-form" class="btn-og" style="font-size:10px;letter-spacing:1px;white-space:nowrap">Fire Dept Sales</a>
 <a href="https://get.haltfire.com" target="_blank" rel="noopener" class="btn-g" style="font-size:10px;letter-spacing:1px;white-space:nowrap">Shop Consumer</a>
 </div>
 <button class="mob-btn" id="mob-btn" onclick="toggleMob()" aria-label="Open menu" aria-expanded="false">
@@ -899,15 +900,15 @@ customerservice@haltfire.com
 <!-- MOBILE MENU -->
 <div class="mob-menu" id="mob" role="dialog" aria-modal="true" aria-label="Mobile menu">
 <button class="mob-close" onclick="toggleMob()" aria-label="Close menu">&times;</button>
-<a href="#" onclick="window.location='firedept.html';toggleMob()">Fire Department</a>
-<a href="#" onclick="window.location='consumer.html';toggleMob()">Home Use</a>
-<a href="#" onclick="window.location='industrial.html';toggleMob()">Industrial</a>
-<a href="#" onclick="window.location='professional.html';toggleMob()">Professional</a>
-<a href="#" onclick="window.location='science.html';toggleMob()">The Science</a>
-<a href="#" onclick="window.location='about.html';toggleMob()">About</a>
-<a href="#" onclick="window.location='retailers.html';toggleMob()">Retailers</a>
-<a href="#" onclick="window.location='contact.html';toggleMob()">Contact</a>
-<a href="#" onclick="window.location='sds.html';toggleMob()">SDS &amp; Documents</a>
+<a href="firedept.html">Fire Department</a>
+<a href="consumer.html">Home Use</a>
+<a href="industrial.html">Industrial</a>
+<a href="professional.html">Professional</a>
+<a href="science.html">The Science</a>
+<a href="about.html">About</a>
+<a href="retailers.html">Retailers</a>
+<a href="contact.html">Contact</a>
+<a href="sds.html">SDS &amp; Documents</a>
 <a href="https://get.haltfire.com" target="_blank" rel="noopener" style="color:var(--green);margin-top:20px">Shop Now at get.haltfire.com &rarr;</a>
 </div>
 
@@ -1039,32 +1040,10 @@ var certData = {
   }
 };
 
-function showCertModal(key) {
-  var d = certData[key];
-  if (!d) return;
-  document.getElementById("cert-modal-logo").src = d.logo;
-  document.getElementById("cert-modal-logo").alt = d.title;
-  document.getElementById("cert-modal-title").textContent = d.title;
-  document.getElementById("cert-modal-body").textContent = d.body;
-  var link = document.getElementById("cert-modal-link");
-  if (key === "usa") {
-    link.style.display = "none";
-  } else {
-    link.style.display = "inline-block";
-    link.href = d.link;
-  }
-  var m = document.getElementById("cert-modal");
-  m.style.display = "flex";
-  document.body.style.overflow = "hidden";
-}
-function closeCertModal() {
-  document.getElementById("cert-modal").style.display = "none";
-  document.body.style.overflow = "";
-}
-document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeCertModal(); });
 </script>
 <script>
 // ===== CERT MODAL =====
+var certReturnFocus = null;
 function showCertModal(key) {
   var d = certData[key]; if (!d) return;
   var m = document.getElementById('cert-modal'); if (!m) return;
@@ -1072,13 +1051,17 @@ function showCertModal(key) {
   m.querySelector('.cm-title').textContent = d.title;
   m.querySelector('.cm-body').textContent = d.body;
   m.querySelector('.cm-link').href = d.link;
+  m.querySelector('.cm-logo').alt = '';
+  certReturnFocus = document.activeElement;
   m.classList.add('open');
   document.body.style.overflow = 'hidden';
+  var cb = m.querySelector('button'); if (cb) cb.focus();
 }
 function closeCertModal() {
   var m = document.getElementById('cert-modal'); if (!m) return;
   m.classList.remove('open');
   document.body.style.overflow = '';
+  if (certReturnFocus && certReturnFocus.focus) { certReturnFocus.focus(); certReturnFocus = null; }
 }
 document.addEventListener('keydown', function(e) {
   if (e.key === 'Escape') {
@@ -1093,7 +1076,14 @@ var lastScroll = 0;
 var topbarEl = document.getElementById('topbar');
 var navEl = document.getElementById('nav');
 if (navEl) navEl.style.top = '40px';
+var scrollTicking = false;
 window.addEventListener('scroll', function() {
+  if (scrollTicking) return;
+  scrollTicking = true;
+  requestAnimationFrame(onPageScroll);
+}, { passive: true });
+function onPageScroll() {
+  scrollTicking = false;
   var s = window.scrollY;
   var topbarH = 40;
   if (navEl) {
@@ -1109,7 +1099,7 @@ window.addEventListener('scroll', function() {
   document.querySelectorAll('.reveal:not(.visible),.reveal-left:not(.visible),.reveal-right:not(.visible),.stagger:not(.visible)').forEach(function(el) {
     if (el.getBoundingClientRect().top < window.innerHeight * 0.88) el.classList.add('visible');
   });
-});
+}
 
 // ===== MOBILE MENU =====
 function toggleMob() {
@@ -1120,9 +1110,11 @@ function toggleMob() {
   btn.classList.toggle('open');
   btn.setAttribute('aria-expanded', isOpen);
   document.body.style.overflow = isOpen ? 'hidden' : '';
+  if (isOpen) { var c = mob.querySelector('.mob-close'); if (c) c.focus(); } else { btn.focus(); }
 }
 
 // ===== HERO SLIDER (only if slides exist) =====
+var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var slides = document.querySelectorAll('.slide');
 var dots = document.querySelectorAll('.dot');
 var cur = 0;
@@ -1137,7 +1129,7 @@ if (slides.length > 0) {
     slides[cur].classList.add('on');
     if (dots[cur]) { dots[cur].classList.add('on'); dots[cur].setAttribute('aria-selected','true'); }
   }
-  setInterval(function(){ goSlide(cur + 1); }, 5000);
+  if (!reduceMotion) setInterval(function(){ if (!document.hidden) goSlide(cur + 1); }, 5000);
 } else {
   function goSlide(n) {}
 }
@@ -1158,8 +1150,14 @@ function toggleFaq(el) {
   var item = el.parentElement;
   var wasOpen = item.classList.contains('open');
   document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
-  if (!wasOpen) item.classList.add('open');
+  document.querySelectorAll('.faq-q[aria-expanded]').forEach(function(q){ q.setAttribute('aria-expanded','false'); });
+  if (!wasOpen) { item.classList.add('open'); el.setAttribute('aria-expanded','true'); }
 }
+
+document.querySelectorAll('.faq-q[role="button"]').forEach(function(q){
+  if (!q.hasAttribute('tabindex')) q.setAttribute('tabindex', '0');
+  q.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleFaq(q); } });
+});
 
 // ===== BAR CHARTS =====
 function initCharts() {
@@ -1262,7 +1260,7 @@ function revGo(n) {
 }
 function revNext() { revGo(revCur + 1); }
 function revPrev() { revGo(revCur - 1); }
-if (revTrack) setInterval(function(){ revNext(); }, 6000);
+if (revTrack && !reduceMotion) setInterval(function(){ if (!document.hidden) revNext(); }, 6000);
 
 // ===== SCROLL TO CONTACT =====
 function scrollToContact(pageId, formId) {
