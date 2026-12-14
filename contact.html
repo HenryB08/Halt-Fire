@@ -3,7 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://get.haltfire.com; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-src 'none'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
 <title>Contact HALT Fire | Sales, Customer Support & Industrial Inquiries</title>
+<link rel="preload" as="image" href="img/firefighter-fire-firefighting-a5p7ebd.webp" fetchpriority="high">
+<link rel="preload" href="fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/raleway-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fugaz-one-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="description" content="Contact HALT Fire for sales, customer support, and industrial pricing at Sales@haltfire.com.">
 <meta property="og:title" content="Contact HALT Fire | Sales, Customer Support & Industrial Inquiries">
 <meta property="og:description" content="Contact HALT Fire for sales, customer support, and industrial pricing at Sales@haltfire.com.">
@@ -11,22 +16,22 @@
 <meta property="og:site_name" content="HALT Fire">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://haltfire.com/contact.html">
-<meta property="og:image" content="https://gogreenfire.com/wp-content/uploads/2022/03/AdobeStock_392851313-e1681745697201-1300x867.jpeg">
+<meta property="og:image" content="https://haltfire.com/img/halt-fire-social-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@halt_fire">
 <meta name="twitter:title" content="Contact HALT Fire | Sales, Customer Support & Industrial Inquiries">
 <meta name="twitter:description" content="Contact HALT Fire for sales, customer support, and industrial pricing at Sales@haltfire.com.">
 <link rel="canonical" href="https://haltfire.com/contact.html">
-<link rel="icon" type="image/png" href="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/a0eac171-0eb1-1c9e-b41a-f8b9fcf20460.png">
-<link rel="shortcut icon" type="image/png" href="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/a0eac171-0eb1-1c9e-b41a-f8b9fcf20460.png">
-<link rel="apple-touch-icon" href="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/a0eac171-0eb1-1c9e-b41a-f8b9fcf20460.png">
-<link rel="dns-prefetch" href="//mcusercontent.com">
-<link rel="dns-prefetch" href="//gogreenfire.com">
-<link rel="dns-prefetch" href="//cdn.prod.website-files.com">
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fugaz+One&family=Barlow+Condensed:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=Montserrat:wght@400;500;600;700&family=Raleway:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <style>
+/* ===== FONTS (self-hosted, latin + latin-ext) ===== */
+@font-face{font-family:'Fugaz One';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/fugaz-one-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/montserrat-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Raleway';font-style:normal;font-weight:500 800;font-display:swap;src:url(fonts/raleway-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Raleway';font-style:normal;font-weight:500 800;font-display:swap;src:url(fonts/raleway-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 /* ===== RESET & ROOT ===== */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -40,10 +45,12 @@
 --max:1200px;
 --ease:cubic-bezier(.22,1,.36,1);
 }
-html{scroll-behavior:smooth;font-size:15px}
+html{scroll-padding-top:110px;scroll-behavior:smooth;font-size:15px}
 body{font-family:var(--body);background:#0a0a0a;color:rgba(255,255,255,.82);line-height:1.9;overflow-x:hidden;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
+:where(img[width][height]){width:auto;height:auto}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
 button{cursor:pointer}
 
 /* ===== ANIMATIONS ===== */
@@ -247,13 +254,13 @@ button{cursor:pointer}
 .ind-card:hover img{transform:scale(1.08);filter:brightness(1.1)}
 .ind-ov{position:absolute;inset:0;background:rgba(0,0,0,.42);display:flex;align-items:flex-end;padding:22px 18px;transition:background .35s}
 .ind-card:hover .ind-ov{background:rgba(0,0,0,.15)}
-.ind-ov h4{font-family:var(--font);font-size:18px;color:#fff;text-transform:uppercase;letter-spacing:.5px}
+.ind-ov h3,.ind-ov h4{font-family:var(--font);font-size:18px;color:#fff;text-transform:uppercase;letter-spacing:.5px}
 .ind-card:hover .ind-ov{opacity:0}
 
 
 /* ===== COMMITMENT ===== */
 .commit-wrap{position:relative;padding:120px 0;overflow:hidden}
-.commit-bg{position:absolute;inset:0;background-image:url('https://gogreenfire.com/wp-content/uploads/2020/10/FD-ENGINE-920x400-1-1500x843.jpg');background-size:cover;background-position:center;transition:transform 8s}
+.commit-bg{position:absolute;inset:0;background-image:url('img/fd-engine-1.webp');background-size:cover;background-position:center;transition:transform 8s}
 .commit-wrap:hover .commit-bg{transform:scale(1.03)}
 .commit-ov{position:absolute;inset:0;background:rgba(0,0,0,.72)}
 .commit-inner{position:relative;z-index:1;text-align:center}
@@ -427,7 +434,7 @@ footer{background:#050505;padding:72px 0 0;color:#fff}
 .faq-icon{width:24px;height:24px;border:1px solid rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;transition:all .3s;color:#fff}
 .faq-item.open .faq-icon{background:var(--green);border-color:var(--green);color:#fff;transform:rotate(45deg)}
 .faq-a{font-size:14px;color:var(--muted);line-height:1.85;max-height:0;overflow:hidden;transition:max-height .45s var(--ease),padding .35s}
-.faq-item.open .faq-a{max-height:200px;padding-bottom:20px}
+.faq-item.open .faq-a{max-height:480px;padding-bottom:20px}
 
 /* ===== SPLIT COMPARISON ===== */
 .vs-split{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
@@ -474,7 +481,7 @@ footer{background:#050505;padding:72px 0 0;color:#fff}
 .pro-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.9) 0%,rgba(0,0,0,.3) 60%,transparent 100%)}
 .pro-content{position:absolute;bottom:0;left:0;right:0;padding:40px 36px;z-index:2}
 .pro-tag{font-family:var(--nav);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--green);border:1px solid var(--green);padding:4px 12px;display:inline-block;margin-bottom:12px}
-.pro-content h3{font-family:var(--font);font-size:28px;color:#fff;text-transform:uppercase;margin-bottom:10px;line-height:1}
+.pro-content h2,.pro-content h3{font-family:var(--font);font-size:28px;color:#fff;text-transform:uppercase;margin-bottom:10px;line-height:1}
 .pro-content p{font-size:13px;color:rgba(255,255,255,.82);line-height:1.7;margin-bottom:16px}
 
 /* ===== TRADE GRID ===== */
@@ -688,7 +695,7 @@ footer{background:#050505;padding:72px 0 0;color:#fff}
 .ind-card{position:relative;overflow:hidden;height:260px;display:block}
 .ind-popup{position:absolute;inset:0;background:rgba(10,10,10,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;opacity:0;transform:translateY(8px);transition:opacity .35s var(--ease),transform .35s var(--ease);pointer-events:none}
 .ind-card:hover .ind-popup{opacity:1;transform:translateY(0);pointer-events:auto}
-.ind-popup h4{font-family:var(--font);font-size:18px;color:var(--green);text-transform:uppercase;margin-bottom:10px}
+.ind-popup h3,.ind-popup h4{font-family:var(--font);font-size:18px;color:var(--green);text-transform:uppercase;margin-bottom:10px}
 .ind-popup p{font-size:12px;color:rgba(255,255,255,.7);line-height:1.7;margin-bottom:14px}
 .ind-popup .btn-g{font-size:10px;padding:8px 18px}
 
@@ -873,7 +880,7 @@ input,select,textarea,.fg input,.fg textarea,.fg select{font-size:16px!important
 <!-- GREENFIRE REFERRAL BANNER -->
 <div id="gf-banner" style="display:none;background:var(--green);padding:10px 24px;text-align:center;position:relative;z-index:9998">
 <div style="display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap">
-<img src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/8c7f2cbe-39b2-9320-be0b-bb06479a0b8a.png" alt="HALT Fire" style="height:28px;width:auto;display:block">
+<img src="img/halt-fire-logo.webp" width="1982" height="1154" alt="HALT Fire" style="height:28px;width:auto;display:block">
 <p style="margin:0;font-family:var(--nav);font-size:12px;font-weight:700;letter-spacing:1px;color:#000">GreenFire® is now HALT Fire, same trusted PFAS-free formula, expanded product line.<a href="about.html" style="color:#000;text-decoration:underline;margin-left:12px">Learn More →</a></p>
 <button onclick="document.getElementById('gf-banner').style.display='none'" style="background:none;border:none;cursor:pointer;color:#000;font-size:16px;font-weight:700;padding:0;line-height:1">×</button>
 </div>
@@ -924,8 +931,8 @@ customerservice@haltfire.com
 <!-- NAV -->
 <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
 <div class="nav-inner">
-<a href="index.html" class="nav-logo" onclick="window.location='index.html'" aria-label="HALT Fire Home">
-<img src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/8c7f2cbe-39b2-9320-be0b-bb06479a0b8a.png" alt="HALT Fire - Non-Toxic Fire Suppression">
+<a href="index.html" class="nav-logo" aria-label="HALT Fire Home">
+<img src="img/halt-fire-logo.webp" width="1982" height="1154" alt="HALT Fire - Non-Toxic Fire Suppression">
 </a>
 <ul class="nav-links" role="list">
 <li><a href="firedept.html" id="nav-firedept">Fire Department</a></li>
@@ -938,7 +945,7 @@ customerservice@haltfire.com
 <li><a href="contact.html" id="nav-contact" class="active">Contact</a></li>
 </ul>
 <div class="nav-ctas">
-<a href="firedept.html" onclick="window.location='firedept.html';setTimeout(()=>{const f=document.querySelector('#page-firedept .contact-sec');if(f)f.scrollIntoView({behavior:'smooth'})},400)" class="btn-og" style="font-size:10px;letter-spacing:1px;white-space:nowrap">Fire Dept Sales</a>
+<a href="firedept.html#fd-contact-form" class="btn-og" style="font-size:10px;letter-spacing:1px;white-space:nowrap">Fire Dept Sales</a>
 <a href="https://get.haltfire.com" target="_blank" rel="noopener" class="btn-g" style="font-size:10px;letter-spacing:1px;white-space:nowrap">Shop Consumer</a>
 </div>
 <button class="mob-btn" id="mob-btn" onclick="toggleMob()" aria-label="Open menu" aria-expanded="false">
@@ -950,35 +957,35 @@ customerservice@haltfire.com
 <!-- MOBILE MENU -->
 <div class="mob-menu" id="mob" role="dialog" aria-modal="true" aria-label="Mobile menu">
 <button class="mob-close" onclick="toggleMob()" aria-label="Close menu">&times;</button>
-<a href="#" onclick="window.location='firedept.html';toggleMob()">Fire Department</a>
-<a href="#" onclick="window.location='consumer.html';toggleMob()">Home Use</a>
-<a href="#" onclick="window.location='industrial.html';toggleMob()">Industrial</a>
-<a href="#" onclick="window.location='professional.html';toggleMob()">Professional</a>
-<a href="#" onclick="window.location='science.html';toggleMob()">The Science</a>
-<a href="#" onclick="window.location='about.html';toggleMob()">About</a>
-<a href="#" onclick="window.location='retailers.html';toggleMob()">Retailers</a>
-<a href="#" onclick="window.location='contact.html';toggleMob()">Contact</a>
-<a href="#" onclick="window.location='sds.html';toggleMob()">SDS &amp; Documents</a>
+<a href="firedept.html">Fire Department</a>
+<a href="consumer.html">Home Use</a>
+<a href="industrial.html">Industrial</a>
+<a href="professional.html">Professional</a>
+<a href="science.html">The Science</a>
+<a href="about.html">About</a>
+<a href="retailers.html">Retailers</a>
+<a href="contact.html">Contact</a>
+<a href="sds.html">SDS &amp; Documents</a>
 <a href="https://get.haltfire.com" target="_blank" rel="noopener" style="color:var(--green);margin-top:20px">Shop Now at get.haltfire.com &rarr;</a>
 </div>
 
 <!-- ===================== HOME PAGE ===================== -->
-<div id="cert-modal" onclick="closeCertModal()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:9999;align-items:center;justify-content:center">
+<div id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-heading" onclick="closeCertModal()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:9999;align-items:center;justify-content:center">
 <div onclick="event.stopPropagation()" style="background:#1a1a1a;border:1px solid rgba(255,255,255,.12);max-width:480px;width:90%;position:relative;overflow:hidden">
-<button onclick="closeCertModal()" style="position:absolute;top:14px;right:16px;background:none;border:none;color:rgba(0,0,0,.5);font-size:24px;cursor:pointer;line-height:1;z-index:2">&times;</button>
+<button onclick="closeCertModal()" aria-label="Close" style="position:absolute;top:14px;right:16px;background:none;border:none;color:rgba(0,0,0,.5);font-size:24px;cursor:pointer;line-height:1;z-index:2">&times;</button>
 <div id="cert-modal-header" style="background:#fff;padding:28px;display:flex;align-items:center;justify-content:center;min-height:110px">
 <img loading="lazy" decoding="async" class="cm-logo" src="" alt="" style="height:72px;width:auto;object-fit:contain;display:block" aria-hidden="true">
 </div>
 <div style="padding:32px">
-<h3 class="cm-title" style="font-family:var(--font);font-size:22px;color:#fff;text-transform:uppercase;margin-bottom:12px"></h3>
+<h3 class="cm-title" id="cert-modal-heading" style="font-family:var(--font);font-size:22px;color:#fff;text-transform:uppercase;margin-bottom:12px"></h3>
 <p class="cm-body" style="font-size:14px;color:rgba(255,255,255,.85);line-height:1.8;margin-bottom:24px"></p>
-<a class="cm-link" href="#" target="_blank" rel="noopener" class="btn-g" style="font-size:12px;padding:12px 24px">Learn More &rarr;</a>
+<a class="cm-link" href="#" target="_blank" rel="noopener" style="font-size:12px;padding:12px 24px">Learn More &rarr;</a>
 </div>
 </div>
 </div>
 <main class="page active" id="page-contact">
 <div class="ph">
-<div class="phb" style="background-image:url('https://gogreenfire.com/wp-content/uploads/2020/12/firefighter-fire-firefighting-A5P7EBD-1500x843.jpg')"></div>
+<div class="phb" style="background-image:url('img/firefighter-fire-firefighting-a5p7ebd.webp')"></div>
 <div class="pho"></div>
 <div class="phc"><div class="phi">
 <span class="pey">Get In Touch</span>
@@ -1035,7 +1042,7 @@ customerservice@haltfire.com
 
 <!-- MAIN CONTACT FORM -->
 <div class="contact-sec" id="contact-form" style="position:relative;overflow:hidden;background:#0a0a0a">
-<img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/664edabdd0c0f28f5db049cf/664f0f88f07959f43549db61_Fire%20Icon.svg" alt="" aria-hidden="true" style="position:absolute;right:-60px;bottom:-40px;width:560px;height:560px;opacity:.06;pointer-events:none;filter:brightness(0) invert(1)">
+<img loading="lazy" decoding="async" src="img/fire-icon.svg" alt="" aria-hidden="true" style="position:absolute;right:-60px;bottom:-40px;width:560px;height:560px;opacity:.06;pointer-events:none;filter:brightness(0) invert(1)">
 <div style="position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--green)"></div>
 <div class="con" style="position:relative;z-index:1">
 <div class="contact-grid">
@@ -1059,14 +1066,14 @@ customerservice@haltfire.com
 </div>
 <form class="form reveal-right" action="https://formspree.io/f/mojyvlqb" method="POST" onsubmit="submitForm(event,this)">
 <div class="form-row">
-<div class="fg"><label>First Name</label><input type="text" name="first_name" placeholder="John" required></div>
-<div class="fg"><label>Last Name</label><input type="text" name="last_name" placeholder="Smith" required></div>
+<div class="fg"><label for="contact-first-name">First Name</label><input id="contact-first-name" type="text" name="first_name" placeholder="John" required></div>
+<div class="fg"><label for="contact-last-name">Last Name</label><input id="contact-last-name" type="text" name="last_name" placeholder="Smith" required></div>
 </div>
-<div class="fg"><label>Email</label><input type="email" name="email" placeholder="john@company.com" required></div>
-<div class="fg"><label>Phone</label><input type="tel" name="phone" placeholder="+1 (555) 000-0000"></div>
-<div class="fg"><label>Organization (if applicable)</label><input type="text" name="org" placeholder="Company / Department / Agency"></div>
-<div class="fg"><label>I'm Inquiring About...</label>
-<select name="type" required>
+<div class="fg"><label for="contact-email">Email</label><input id="contact-email" type="email" name="email" placeholder="john@company.com" required></div>
+<div class="fg"><label for="contact-phone">Phone</label><input id="contact-phone" type="tel" name="phone" placeholder="+1 (555) 000-0000"></div>
+<div class="fg"><label for="contact-org">Organization (if applicable)</label><input id="contact-org" type="text" name="org" placeholder="Company / Department / Agency"></div>
+<div class="fg"><label for="contact-type">I'm Inquiring About...</label>
+<select id="contact-type" name="type" required>
 <option value="">Select...</option>
 <option>Consumer Products</option>
 <option>Industrial / AFFF Replacement</option>
@@ -1077,7 +1084,8 @@ customerservice@haltfire.com
 <option>Other</option>
 </select>
 </div>
-<div class="fg"><label>Message</label><textarea name="message" placeholder="Tell us what you need &mdash; pricing, samples, specs, SDS, or just a question..." style="min-height:130px"></textarea></div>
+<div class="fg"><label for="contact-message">Message</label><textarea id="contact-message" name="message" placeholder="Tell us what you need &mdash; pricing, samples, specs, SDS, or just a question..." style="min-height:130px"></textarea></div>
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <button type="submit" class="btn-sub" data-default-text="">Send Message</button>
 </form>
 </div>
@@ -1093,10 +1101,10 @@ customerservice@haltfire.com
 </div>
 </div>
 <div class="ql-grid">
-<a href="consumer.html" class="ql-card"><img src="https://gogreenfire.com/wp-content/uploads/2020/12/AdobeStock_223068772-1500x843.jpeg" alt="HALT Consumer" loading="lazy"><div class="ql-ov"><span>Consumer Products</span></div></a>
-<a href="industrial.html" class="ql-card"><img src="https://gogreenfire.com/wp-content/uploads/2020/12/firefighter-fire-firefighting-A5P7EBD-1500x843.jpg" alt="HALT Industrial" loading="lazy"><div class="ql-ov"><span>Industrial / AFFF Replacement</span></div></a>
-<a href="professional.html" class="ql-card"><img src="https://gogreenfire.com/wp-content/uploads/2020/12/UTILITY-2-1500x843.jpeg" alt="HALT Professional" loading="lazy"><div class="ql-ov"><span>Contractor Series</span></div></a>
-<a href="science.html" class="ql-card"><img src="https://gogreenfire.com/wp-content/uploads/2020/10/Crib-Fire-Test-1500x844.jpg" alt="HALT Science" loading="lazy"><div class="ql-ov"><span>The Science</span></div></a>
+<a href="consumer.html" class="ql-card"><img src="img/adobestock-223068772.webp" width="1500" height="843" alt="HALT Consumer" loading="lazy"><div class="ql-ov"><span>Consumer Products</span></div></a>
+<a href="industrial.html" class="ql-card"><img src="img/firefighter-fire-firefighting-a5p7ebd.webp" width="1500" height="843" alt="HALT Industrial" loading="lazy"><div class="ql-ov"><span>Industrial / AFFF Replacement</span></div></a>
+<a href="professional.html" class="ql-card"><img src="img/utility-2.webp" width="1500" height="843" alt="HALT Professional" loading="lazy"><div class="ql-ov"><span>Contractor Series</span></div></a>
+<a href="science.html" class="ql-card"><img src="img/crib-fire-test.webp" width="1500" height="844" alt="HALT Science" loading="lazy"><div class="ql-ov"><span>The Science</span></div></a>
 </div>
 </section>
 </main>
@@ -1106,8 +1114,8 @@ customerservice@haltfire.com
 <div class="con">
 <div class="f-grid">
 <div>
-<a href="index.html" class="f-logo" aria-hidden="true"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/8c7f2cbe-39b2-9320-be0b-bb06479a0b8a.png" alt="HALT Fire &mdash; Non-Toxic PFAS-Free Fire Suppression Powered by GreenFire Technology"></a>
-<p class="f-tag"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/664edabdd0c0f28f5db049cf/664f0f88f07959f43549db61_Fire%20Icon.svg" alt="" style="width:18px;height:18px;display:inline-block;vertical-align:middle;margin-right:6px;margin-bottom:2px"> 100% PFAS-free fire suppression for consumers, fire departments, contractors, and industrial operators. Powered by patented GreenFire&reg; technology. NSF certified. UL classified (Multi-Class Foam Wetting Agent). Made in USA. &copy; 2026 Prime Safety US Inc.</p>
+<a href="index.html" class="f-logo" aria-hidden="true" tabindex="-1"><img loading="lazy" decoding="async" src="img/halt-fire-logo.webp" width="1982" height="1154" alt="HALT Fire &mdash; Non-Toxic PFAS-Free Fire Suppression Powered by GreenFire Technology"></a>
+<p class="f-tag"><img loading="lazy" decoding="async" src="img/fire-icon.svg" alt="" style="width:18px;height:18px;display:inline-block;vertical-align:middle;margin-right:6px;margin-bottom:2px"> 100% PFAS-free fire suppression for consumers, fire departments, contractors, and industrial operators. Powered by patented GreenFire&reg; technology. NSF certified. UL classified (Multi-Class Foam Wetting Agent). Made in USA. &copy; 2026 Prime Safety US Inc.</p>
 <address class="f-addr" style="font-style:normal;font-size:12.5px;color:rgba(255,255,255,.62);line-height:1.7;margin-top:14px"><strong style="color:rgba(255,255,255,.8);font-weight:700">HALT Fire</strong><br>513 Main St, Windermere, FL 34786</address>
 <div class="f-soc">
 <a href="https://www.instagram.com/haltfireofficial" target="_blank" rel="noopener" class="soc" aria-label="HALT Fire Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
@@ -1156,69 +1164,47 @@ customerservice@haltfire.com
 <script>
 var certData = {
   ul: {
-    logo: "https://gogreenfire.com/wp-content/uploads/2023/04/GreenFire_UL_Classified.jpeg",
+    logo: "img/greenfire-ul-classified.webp",
     title: "UL Classified — Underwriters Laboratories",
     body: "The HALT Industrial Multi-Class Foam Wetting Agent is UL Classified (UL File EX28775, category Wetting Agents), independently evaluated by Underwriters Laboratories, the most recognized third-party safety certification body in North America. UL Classification confirms the Multi-Class Foam Wetting Agent has been tested against established fire safety performance standards for Class A and Class B fires. Fire departments, procurement officers, and AHJs (Authorities Having Jurisdiction) recognize UL Classification as a baseline requirement for firefighting agents. This is one of the most rigorous independent validations available for wetting agent concentrates.",
     link: "https://www.ul.com"
   },
   nfpa: {
-    logo: "https://gogreenfire.com/wp-content/uploads/2025/03/NFPA-Badge.png",
+    logo: "img/nfpa-badge.webp",
     title: "NFPA Individual Member — National Fire Protection Association",
     body: "HALT Industrial holds NFPA Individual Membership. The NFPA is the global authority on fire safety codes and standards. NFPA 11 governs the application of foam concentrates in firefighting — including proportioning, discharge, and performance requirements. NFPA 18 covers wetting agent concentrates. HALT Industrial GFFF is formulated in alignment with NFPA code requirements, ensuring compliance for fire department procurement and deployment.",
     link: "https://www.nfpa.org"
   },
   nsf: {
-    logo: "https://gogreenfire.com/wp-content/uploads/2022/03/DM-REV-1-NSF-LOGO-P1-e1649111989397.png",
+    logo: "img/dm-rev-1-nsf-logo-p1.webp",
     title: "NSF White Book Registration — Nonfood Compounds Class P1",
     body: "HALT holds NSF White Book Registration (Class P1) — making it the first and only fire suppressant in history to be NSF White Book listed for food-safe use. This certification means HALT can be safely deployed in food processing facilities, commercial kitchens, grocery distribution centers, restaurants, and organic farms — with no hazmat cleanup required. Simply rinse with water. NSF Class P1 registration is required by major food retailers, USDA-certified facilities, and food-grade industrial operators.",
     link: "https://www.nsf.org"
   },
   omri: {
-    logo: "https://gogreenfire.com/wp-content/uploads/2020/10/omri-listed-logo.jpg",
+    logo: "img/omri-listed-logo.webp",
     title: "OMRI Listed — Organic Materials Review Institute",
     body: "HALT is OMRI Listed, approved for use in certified organic farming and food production environments. The OMRI seal confirms HALT contains no synthetic materials prohibited under USDA National Organic Program (NOP) standards. OMRI listing makes HALT the only fire suppression product approved for use in organic vineyards, orchards, organic food processing facilities, and certified organic agricultural operations — without risk of losing organic certification.",
     link: "https://www.omri.org"
   },
   greenscreen: {
-    logo: "https://gogreenfire.com/wp-content/uploads/2021/04/greenscreen-certified-logo_400_400_s-e1649112024950.png",
+    logo: "img/greenscreen-certified-logo-400-400-s.webp",
     title: "GreenScreen Certified™ — Chemical Hazard Assessment",
     body: "GreenScreen Certified is one of the most rigorous chemical hazard assessment standards in the world. Achieving GreenScreen Certification means every ingredient in HALT has been screened at the molecular level against comprehensive health and environmental benchmarks. HALT's GreenScreen certification confirms zero PFAS, zero phosphorous, zero fluorine, and no known carcinogens — preferred by green building programs (LEED), sustainability procurement teams, municipal environmental compliance departments, and any organization with ESG or chemical transparency commitments.",
     link: "https://www.greenscreenchemicals.org"
   },
   usa: {
-    logo: "https://gogreenfire.com/wp-content/uploads/2022/03/USA.png",
+    logo: "img/usa.webp",
     title: "Made in USA — Formulated, Manufactured &amp; Tested Domestically",
     body: "Every HALT Industrial and HALT Professional product is formulated, manufactured, and quality-tested in the United States under direct oversight at US facilities — never imported or contract-manufactured overseas. Made in USA production means reliable domestic supply chains, rigorous batch-level quality control, and no dependence on foreign chemical manufacturing. For fire departments, municipalities, and government purchasers with Buy American requirements, HALT Industrial is the clear choice.",
     link: "https://haltfire.com/about"
   }
 };
 
-function showCertModal(key) {
-  var d = certData[key];
-  if (!d) return;
-  document.getElementById("cert-modal-logo").src = d.logo;
-  document.getElementById("cert-modal-logo").alt = d.title;
-  document.getElementById("cert-modal-title").textContent = d.title;
-  document.getElementById("cert-modal-body").textContent = d.body;
-  var link = document.getElementById("cert-modal-link");
-  if (key === "usa") {
-    link.style.display = "none";
-  } else {
-    link.style.display = "inline-block";
-    link.href = d.link;
-  }
-  var m = document.getElementById("cert-modal");
-  m.style.display = "flex";
-  document.body.style.overflow = "hidden";
-}
-function closeCertModal() {
-  document.getElementById("cert-modal").style.display = "none";
-  document.body.style.overflow = "";
-}
-document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeCertModal(); });
 </script>
 <script>
 // ===== CERT MODAL =====
+var certReturnFocus = null;
 function showCertModal(key) {
   var d = certData[key]; if (!d) return;
   var m = document.getElementById('cert-modal'); if (!m) return;
@@ -1226,13 +1212,17 @@ function showCertModal(key) {
   m.querySelector('.cm-title').textContent = d.title;
   m.querySelector('.cm-body').textContent = d.body;
   m.querySelector('.cm-link').href = d.link;
+  m.querySelector('.cm-logo').alt = '';
+  certReturnFocus = document.activeElement;
   m.style.display='flex';
   document.body.style.overflow = 'hidden';
+  var cb = m.querySelector('button'); if (cb) cb.focus();
 }
 function closeCertModal() {
   var m = document.getElementById('cert-modal'); if (!m) return;
   m.style.display='none';
   document.body.style.overflow = '';
+  if (certReturnFocus && certReturnFocus.focus) { certReturnFocus.focus(); certReturnFocus = null; }
 }
 document.addEventListener('keydown', function(e) {
   if (e.key === 'Escape') {
@@ -1247,7 +1237,14 @@ var lastScroll = 0;
 var topbarEl = document.getElementById('topbar');
 var navEl = document.getElementById('nav');
 if (navEl) navEl.style.top = '40px';
+var scrollTicking = false;
 window.addEventListener('scroll', function() {
+  if (scrollTicking) return;
+  scrollTicking = true;
+  requestAnimationFrame(onPageScroll);
+}, { passive: true });
+function onPageScroll() {
+  scrollTicking = false;
   var s = window.scrollY;
   var topbarH = 40;
   if (navEl) {
@@ -1263,7 +1260,7 @@ window.addEventListener('scroll', function() {
   document.querySelectorAll('.reveal:not(.visible),.reveal-left:not(.visible),.reveal-right:not(.visible),.stagger:not(.visible)').forEach(function(el) {
     if (el.getBoundingClientRect().top < window.innerHeight * 0.88) el.classList.add('visible');
   });
-});
+}
 
 // ===== MOBILE MENU =====
 function toggleMob() {
@@ -1274,9 +1271,11 @@ function toggleMob() {
   btn.classList.toggle('open');
   btn.setAttribute('aria-expanded', isOpen);
   document.body.style.overflow = isOpen ? 'hidden' : '';
+  if (isOpen) { var c = mob.querySelector('.mob-close'); if (c) c.focus(); } else { btn.focus(); }
 }
 
 // ===== HERO SLIDER (only if slides exist) =====
+var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var slides = document.querySelectorAll('.slide');
 var dots = document.querySelectorAll('.dot');
 var cur = 0;
@@ -1291,7 +1290,7 @@ if (slides.length > 0) {
     slides[cur].classList.add('on');
     if (dots[cur]) { dots[cur].classList.add('on'); dots[cur].setAttribute('aria-selected','true'); }
   }
-  setInterval(function(){ goSlide(cur + 1); }, 5000);
+  if (!reduceMotion) setInterval(function(){ if (!document.hidden) goSlide(cur + 1); }, 5000);
 } else {
   function goSlide(n) {}
 }
@@ -1312,8 +1311,14 @@ function toggleFaq(el) {
   var item = el.parentElement;
   var wasOpen = item.classList.contains('open');
   document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
-  if (!wasOpen) item.style.display='flex';
+  document.querySelectorAll('.faq-q[aria-expanded]').forEach(function(q){ q.setAttribute('aria-expanded','false'); });
+  if (!wasOpen) { item.classList.add('open'); el.setAttribute('aria-expanded','true'); }
 }
+
+document.querySelectorAll('.faq-q[role="button"]').forEach(function(q){
+  if (!q.hasAttribute('tabindex')) q.setAttribute('tabindex', '0');
+  q.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleFaq(q); } });
+});
 
 // ===== BAR CHARTS =====
 function initCharts() {
@@ -1416,7 +1421,7 @@ function revGo(n) {
 }
 function revNext() { revGo(revCur + 1); }
 function revPrev() { revGo(revCur - 1); }
-if (revTrack) setInterval(function(){ revNext(); }, 6000);
+if (revTrack && !reduceMotion) setInterval(function(){ if (!document.hidden) revNext(); }, 6000);
 
 // ===== SCROLL TO CONTACT =====
 function scrollToContact(pageId, formId) {

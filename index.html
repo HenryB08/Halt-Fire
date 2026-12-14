@@ -3,7 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://get.haltfire.com; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; frame-src 'none'; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
 <title>HALT Fire | #1 PFAS-Free Fire Suppression | NSF Certified | AFFF Replacement | Made in USA</title>
+<link rel="preload" as="image" href="img/greenfire-fire-supression-slider1-1.webp" fetchpriority="high">
+<link rel="preload" href="fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/raleway-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fugaz-one-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="description" content="HALT Fire is America's most complete PFAS-free fire safety lineup: NSF certified, government-tested, and made in the USA.">
 <meta property="og:title" content="HALT Fire | #1 PFAS-Free Fire Suppression | NSF Certified | AFFF Replacement | Made in USA">
 <meta property="og:description" content="HALT Fire is America's most complete PFAS-free fire safety lineup: NSF certified, government-tested, and made in the USA.">
@@ -11,23 +16,22 @@
 <meta property="og:site_name" content="HALT Fire">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://haltfire.com/">
-<meta property="og:image" content="https://gogreenfire.com/wp-content/uploads/2022/03/AdobeStock_392851313-e1681745697201-1300x867.jpeg">
+<meta property="og:image" content="https://haltfire.com/img/halt-fire-social-share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@halt_fire">
 <meta name="twitter:title" content="HALT Fire | #1 PFAS-Free Fire Suppression | NSF Certified | AFFF Replacement | Made in USA">
 <meta name="twitter:description" content="HALT Fire is America's most complete PFAS-free fire safety lineup: NSF certified, government-tested, and made in the USA.">
 <link rel="canonical" href="https://haltfire.com/">
-<link rel="icon" type="image/png" href="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/a0eac171-0eb1-1c9e-b41a-f8b9fcf20460.png">
-<link rel="shortcut icon" type="image/png" href="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/a0eac171-0eb1-1c9e-b41a-f8b9fcf20460.png">
-<link rel="apple-touch-icon" href="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/a0eac171-0eb1-1c9e-b41a-f8b9fcf20460.png">
-<link rel="dns-prefetch" href="//mcusercontent.com">
-<link rel="dns-prefetch" href="//gogreenfire.com">
-<link rel="dns-prefetch" href="//cdn.prod.website-files.com">
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="https://gogreenfire.com/wp-content/uploads/2020/10/FD-ENGINE-920x400-1-1500x843.jpg">
-<link href="https://fonts.googleapis.com/css2?family=Fugaz+One&family=Barlow+Condensed:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=Montserrat:wght@400;500;600;700&family=Raleway:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <style>
+/* ===== FONTS (self-hosted, latin + latin-ext) ===== */
+@font-face{font-family:'Fugaz One';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/fugaz-one-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/montserrat-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/montserrat-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Raleway';font-style:normal;font-weight:500 800;font-display:swap;src:url(fonts/raleway-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Raleway';font-style:normal;font-weight:500 800;font-display:swap;src:url(fonts/raleway-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 /* ===== RESET & ROOT ===== */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -41,10 +45,12 @@
 --max:1200px;
 --ease:cubic-bezier(.22,1,.36,1);
 }
-html{scroll-behavior:smooth;font-size:15px;overflow-x:clip}
+html{scroll-padding-top:110px;scroll-behavior:smooth;font-size:15px;overflow-x:clip}
 body{font-family:var(--body);background:#0a0a0a;color:rgba(255,255,255,.82);line-height:1.9;overflow-x:hidden;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
+:where(img[width][height]){width:auto;height:auto}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
 button{cursor:pointer}
 
 /* ===== ANIMATIONS ===== */
@@ -179,9 +185,9 @@ button{cursor:pointer}
 .hero-ctas .btn-g{font-size:12px;padding:14px 30px}
 .hero-ctas .btn-og{font-size:12px;padding:13px 30px;color:#fff;border-color:rgba(255,255,255,.74)}
 .hero-ctas .btn-og:hover{background:#fff;color:var(--dark)}
-.dots{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:3}
-.dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.3);border:none;transition:background .3s,transform .3s}
-.dot.on{background:#fff;transform:scale(1.3)}
+.dots{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);display:flex;gap:0;z-index:3}
+.dot{width:24px;height:24px;padding:8px;background-clip:content-box;border-radius:50%;background-color:rgba(255,255,255,.3);border:none;cursor:pointer;transition:background .3s,transform .3s}
+.dot.on{background-color:#fff;transform:scale(1.3)}
 .hero-scroll{position:absolute;bottom:60px;right:40px;z-index:3;display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,.74);font-family:var(--nav);font-size:9px;letter-spacing:2px;text-transform:uppercase}
 .hero-scroll-line{width:1px;height:48px;background:rgba(255,255,255,.25);animation:float 2s ease-in-out infinite}
 
@@ -248,13 +254,13 @@ button{cursor:pointer}
 .ind-card:hover img{transform:scale(1.08);filter:brightness(1.1)}
 .ind-ov{position:absolute;inset:0;background:rgba(0,0,0,.42);display:flex;align-items:flex-end;padding:22px 18px;transition:background .35s}
 .ind-card:hover .ind-ov{background:rgba(0,0,0,.15)}
-.ind-ov h4{font-family:var(--font);font-size:18px;color:#fff;text-transform:uppercase;letter-spacing:.5px}
+.ind-ov h3,.ind-ov h4{font-family:var(--font);font-size:18px;color:#fff;text-transform:uppercase;letter-spacing:.5px}
 .ind-card:hover .ind-ov{opacity:0}
 
 
 /* ===== COMMITMENT ===== */
 .commit-wrap{position:relative;padding:120px 0;overflow:hidden}
-.commit-bg{position:absolute;inset:0;background-image:url('https://gogreenfire.com/wp-content/uploads/2020/10/FD-ENGINE-920x400-1-1500x843.jpg');background-size:cover;background-position:center;transition:transform 8s}
+.commit-bg{position:absolute;inset:0;background-image:url('img/fd-engine-1.webp');background-size:cover;background-position:center;transition:transform 8s}
 .commit-wrap:hover .commit-bg{transform:scale(1.03)}
 .commit-ov{position:absolute;inset:0;background:rgba(0,0,0,.72)}
 .commit-inner{position:relative;z-index:1;text-align:center}
@@ -428,7 +434,7 @@ footer{background:#050505;padding:72px 0 0;color:#fff}
 .faq-icon{width:24px;height:24px;border:1px solid rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0;transition:all .3s;color:#fff}
 .faq-item.open .faq-icon{background:var(--green);border-color:var(--green);color:#fff;transform:rotate(45deg)}
 .faq-a{font-size:14px;color:var(--muted);line-height:1.85;max-height:0;overflow:hidden;transition:max-height .45s var(--ease),padding .35s}
-.faq-item.open .faq-a{max-height:200px;padding-bottom:20px}
+.faq-item.open .faq-a{max-height:480px;padding-bottom:20px}
 
 /* ===== SPLIT COMPARISON ===== */
 .vs-split{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
@@ -475,7 +481,7 @@ footer{background:#050505;padding:72px 0 0;color:#fff}
 .pro-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.9) 0%,rgba(0,0,0,.3) 60%,transparent 100%)}
 .pro-content{position:absolute;bottom:0;left:0;right:0;padding:40px 36px;z-index:2}
 .pro-tag{font-family:var(--nav);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--green);border:1px solid var(--green);padding:4px 12px;display:inline-block;margin-bottom:12px}
-.pro-content h3{font-family:var(--font);font-size:28px;color:#fff;text-transform:uppercase;margin-bottom:10px;line-height:1}
+.pro-content h2,.pro-content h3{font-family:var(--font);font-size:28px;color:#fff;text-transform:uppercase;margin-bottom:10px;line-height:1}
 .pro-content p{font-size:13px;color:rgba(255,255,255,.82);line-height:1.7;margin-bottom:16px}
 
 /* ===== TRADE GRID ===== */
@@ -689,7 +695,7 @@ footer{background:#050505;padding:72px 0 0;color:#fff}
 .ind-card{position:relative;overflow:hidden;height:260px;display:block}
 .ind-popup{position:absolute;inset:0;background:rgba(10,10,10,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;opacity:0;transform:translateY(8px);transition:opacity .35s var(--ease),transform .35s var(--ease);pointer-events:none}
 .ind-card:hover .ind-popup{opacity:1;transform:translateY(0);pointer-events:auto}
-.ind-popup h4{font-family:var(--font);font-size:18px;color:var(--green);text-transform:uppercase;margin-bottom:10px}
+.ind-popup h3,.ind-popup h4{font-family:var(--font);font-size:18px;color:var(--green);text-transform:uppercase;margin-bottom:10px}
 .ind-popup p{font-size:12px;color:rgba(255,255,255,.7);line-height:1.7;margin-bottom:14px}
 .ind-popup .btn-g{font-size:10px;padding:8px 18px}
 
@@ -875,7 +881,7 @@ input,select,textarea,.fg input,.fg textarea,.fg select{font-size:16px!important
 [style*="grid-template-columns:repeat(5,1fr)"],[style*="grid-template-columns:repeat(6,1fr)"]{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://haltfire.com/#organization","name":"HALT Fire","alternateName":"Prime Safety US Inc.","url":"https://haltfire.com","logo":"https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/8c7f2cbe-39b2-9320-be0b-bb06479a0b8a.png","sameAs":["https://www.instagram.com/haltfireofficial","https://www.facebook.com/people/HaltFire/61557769262146/","https://www.linkedin.com/company/haltfire","https://www.youtube.com/@HALT_FIRE","https://x.com/halt_fire"],"address":{"@type":"PostalAddress","streetAddress":"513 Main St","addressLocality":"Windermere","addressRegion":"FL","postalCode":"34786","addressCountry":"US"},"contactPoint":{"@type":"ContactPoint","email":"Sales@haltfire.com","contactType":"sales"},"description":"HALT Fire is the only NSF-certified, PFAS-free fire suppression platform serving home, industrial, and professional markets. Made in USA."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://haltfire.com/#organization","name":"HALT Fire","alternateName":"Prime Safety US Inc.","url":"https://haltfire.com","logo":"https://haltfire.com/img/halt-fire-logo.png","sameAs":["https://www.instagram.com/haltfireofficial","https://www.facebook.com/people/HaltFire/61557769262146/","https://www.linkedin.com/company/haltfire","https://www.youtube.com/@HALT_FIRE","https://x.com/halt_fire"],"address":{"@type":"PostalAddress","streetAddress":"513 Main St","addressLocality":"Windermere","addressRegion":"FL","postalCode":"34786","addressCountry":"US"},"contactPoint":{"@type":"ContactPoint","email":"Sales@haltfire.com","contactType":"sales"},"description":"HALT Fire is the only NSF-certified, PFAS-free fire suppression platform serving home, industrial, and professional markets. Made in USA."}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://haltfire.com/#website","url":"https://haltfire.com","name":"HALT Fire","publisher":{"@id":"https://haltfire.com/#organization"},"inLanguage":"en-US"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://haltfire.com/"}]}</script>
 </head>
@@ -883,7 +889,7 @@ input,select,textarea,.fg input,.fg textarea,.fg select{font-size:16px!important
 <!-- GREENFIRE REFERRAL BANNER -->
 <div id="gf-banner" style="display:none;background:var(--green);padding:10px 24px;text-align:center;position:relative;z-index:9998">
 <div style="display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap">
-<img src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/8c7f2cbe-39b2-9320-be0b-bb06479a0b8a.png" alt="HALT Fire" style="height:28px;width:auto;display:block">
+<img src="img/halt-fire-logo.webp" width="1982" height="1154" alt="HALT Fire" style="height:28px;width:auto;display:block">
 <p style="margin:0;font-family:var(--nav);font-size:12px;font-weight:700;letter-spacing:1px;color:#000">GreenFire® is now HALT Fire, same trusted PFAS-free formula, expanded product line.<a href="about.html" style="color:#000;text-decoration:underline;margin-left:12px">Learn More →</a></p>
 <button onclick="document.getElementById('gf-banner').style.display='none'" style="background:none;border:none;cursor:pointer;color:#000;font-size:16px;font-weight:700;padding:0;line-height:1">×</button>
 </div>
@@ -934,8 +940,8 @@ customerservice@haltfire.com
 <!-- NAV -->
 <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
 <div class="nav-inner">
-<a href="index.html" class="nav-logo" onclick="window.location='index.html'" aria-label="HALT Fire Home">
-<img src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/8c7f2cbe-39b2-9320-be0b-bb06479a0b8a.png" alt="HALT Fire - Non-Toxic Fire Suppression">
+<a href="index.html" class="nav-logo" aria-label="HALT Fire Home">
+<img src="img/halt-fire-logo.webp" width="1982" height="1154" alt="HALT Fire - Non-Toxic Fire Suppression">
 </a>
 <ul class="nav-links" role="list">
 <li><a href="firedept.html" id="nav-firedept">Fire Department</a></li>
@@ -948,7 +954,7 @@ customerservice@haltfire.com
 <li><a href="contact.html" id="nav-contact">Contact</a></li>
 </ul>
 <div class="nav-ctas">
-<a href="firedept.html" onclick="window.location='firedept.html';setTimeout(()=>{const f=document.querySelector('#page-firedept .contact-sec');if(f)f.scrollIntoView({behavior:'smooth'})},400)" class="btn-og" style="font-size:10px;letter-spacing:1px;white-space:nowrap">Fire Dept Sales</a>
+<a href="firedept.html#fd-contact-form" class="btn-og" style="font-size:10px;letter-spacing:1px;white-space:nowrap">Fire Dept Sales</a>
 <a href="https://get.haltfire.com" target="_blank" rel="noopener" class="btn-g" style="font-size:10px;letter-spacing:1px;white-space:nowrap">Shop Consumer</a>
 </div>
 <button class="mob-btn" id="mob-btn" onclick="toggleMob()" aria-label="Open menu" aria-expanded="false">
@@ -960,29 +966,29 @@ customerservice@haltfire.com
 <!-- MOBILE MENU -->
 <div class="mob-menu" id="mob" role="dialog" aria-modal="true" aria-label="Mobile menu">
 <button class="mob-close" onclick="toggleMob()" aria-label="Close menu">&times;</button>
-<a href="#" onclick="window.location='firedept.html';toggleMob()">Fire Department</a>
-<a href="#" onclick="window.location='consumer.html';toggleMob()">Home Use</a>
-<a href="#" onclick="window.location='industrial.html';toggleMob()">Industrial</a>
-<a href="#" onclick="window.location='professional.html';toggleMob()">Professional</a>
-<a href="#" onclick="window.location='science.html';toggleMob()">The Science</a>
-<a href="#" onclick="window.location='about.html';toggleMob()">About</a>
-<a href="#" onclick="window.location='retailers.html';toggleMob()">Retailers</a>
-<a href="#" onclick="window.location='contact.html';toggleMob()">Contact</a>
-<a href="#" onclick="window.location='sds.html';toggleMob()">SDS &amp; Documents</a>
+<a href="firedept.html">Fire Department</a>
+<a href="consumer.html">Home Use</a>
+<a href="industrial.html">Industrial</a>
+<a href="professional.html">Professional</a>
+<a href="science.html">The Science</a>
+<a href="about.html">About</a>
+<a href="retailers.html">Retailers</a>
+<a href="contact.html">Contact</a>
+<a href="sds.html">SDS &amp; Documents</a>
 <a href="https://get.haltfire.com" target="_blank" rel="noopener" style="color:var(--green);margin-top:20px">Shop Now at get.haltfire.com &rarr;</a>
 </div>
 
 <!-- ===================== HOME PAGE ===================== -->
-<div id="cert-modal" onclick="closeCertModal()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:9999;align-items:center;justify-content:center">
+<div id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-heading" onclick="closeCertModal()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:9999;align-items:center;justify-content:center">
 <div onclick="event.stopPropagation()" style="background:#1a1a1a;border:1px solid rgba(255,255,255,.12);max-width:480px;width:90%;position:relative;overflow:hidden">
-<button onclick="closeCertModal()" style="position:absolute;top:14px;right:16px;background:none;border:none;color:rgba(0,0,0,.5);font-size:24px;cursor:pointer;line-height:1;z-index:2">&times;</button>
+<button onclick="closeCertModal()" aria-label="Close" style="position:absolute;top:14px;right:16px;background:none;border:none;color:rgba(0,0,0,.5);font-size:24px;cursor:pointer;line-height:1;z-index:2">&times;</button>
 <div id="cert-modal-header" style="background:#fff;padding:28px;display:flex;align-items:center;justify-content:center;min-height:110px">
 <img loading="lazy" decoding="async" class="cm-logo" src="" alt="" style="height:72px;width:auto;object-fit:contain;display:block" aria-hidden="true">
 </div>
 <div style="padding:32px">
-<h3 class="cm-title" style="font-family:var(--font);font-size:22px;color:#fff;text-transform:uppercase;margin-bottom:12px"></h3>
+<h3 class="cm-title" id="cert-modal-heading" style="font-family:var(--font);font-size:22px;color:#fff;text-transform:uppercase;margin-bottom:12px"></h3>
 <p class="cm-body" style="font-size:14px;color:rgba(255,255,255,.85);line-height:1.8;margin-bottom:24px"></p>
-<a class="cm-link" href="#" target="_blank" rel="noopener" class="btn-g" style="font-size:12px;padding:12px 24px">Learn More &rarr;</a>
+<a class="cm-link" href="#" target="_blank" rel="noopener" style="font-size:12px;padding:12px 24px">Learn More &rarr;</a>
 </div>
 </div>
 </div>
@@ -990,15 +996,15 @@ customerservice@haltfire.com
 
 <!-- HERO SLIDER -->
 <section class="hero" aria-label="HALT Fire hero">
-<div class="slide on" style="background-image:url('https://gogreenfire.com/wp-content/uploads/2022/05/GreenFire-Fire-Supression-Slider1-1.jpeg');background-position:center center" role="img" aria-label="HALT Fire suppression in action"><div class="slide-overlay"></div></div>
-<div class="slide" style="background-image:url('https://gogreenfire.com/wp-content/uploads/2022/05/GreenFire-Fire-Prevention-Slider-utility-1.jpeg');background-position:center center" role="img" aria-label="HALT utility fire prevention"><div class="slide-overlay"></div></div>
-<div class="slide" style="background-image:url('https://gogreenfire.com/wp-content/uploads/2022/05/GReenFire-Fire-Supression-truck-1.jpeg');background-position:center center" role="img" aria-label="HALT Industrial fire truck deployment"><div class="slide-overlay"></div></div>
-<div class="slide" style="background-image:url('https://gogreenfire.com/wp-content/uploads/2022/05/GreenFire-Fire-Prevention-Slider-1.jpeg');background-position:center center" role="img" aria-label="HALT fire prevention"><div class="slide-overlay"></div></div>
-<div class="slide" style="background-image:url('https://gogreenfire.com/wp-content/uploads/2020/02/forest-1500x843.jpg');background-position:center center" role="img" aria-label="HALT wildland fire protection"><div class="slide-overlay"></div></div>
-<div class="slide" style="background-image:url('https://gogreenfire.com/wp-content/uploads/2020/10/FD-ENGINE-920x400-1-1500x843.jpg');background-position:center center" role="img" aria-label="HALT fire department engine"><div class="slide-overlay"></div></div>
+<div class="slide on" style="background-image:url('img/greenfire-fire-supression-slider1-1.webp');background-position:center center" role="img" aria-label="HALT Fire suppression in action"><div class="slide-overlay"></div></div>
+<div class="slide" data-bg="img/greenfire-fire-prevention-slider-utility-1.webp" style="background-position:center center" role="img" aria-label="HALT utility fire prevention"><div class="slide-overlay"></div></div>
+<div class="slide" data-bg="img/greenfire-fire-supression-truck-1.webp" style="background-position:center center" role="img" aria-label="HALT Industrial fire truck deployment"><div class="slide-overlay"></div></div>
+<div class="slide" data-bg="img/greenfire-fire-prevention-slider-1.webp" style="background-position:center center" role="img" aria-label="HALT fire prevention"><div class="slide-overlay"></div></div>
+<div class="slide" data-bg="img/forest.webp" style="background-position:center center" role="img" aria-label="HALT wildland fire protection"><div class="slide-overlay"></div></div>
+<div class="slide" data-bg="img/fd-engine-1.webp" style="background-position:center center" role="img" aria-label="HALT fire department engine"><div class="slide-overlay"></div></div>
 <div class="hero-content">
 <div class="hero-body">
-<img loading="eager" decoding="async" src="https://cdn.prod.website-files.com/664edabdd0c0f28f5db049cf/664f0f88f07959f43549db61_Fire%20Icon.svg" alt="HALT Fire" style="width:48px;height:48px;display:block;margin:0 auto 6px;animation:float 3s ease-in-out infinite;filter:drop-shadow(0 4px 12px rgba(0,0,0,.5))">
+<img loading="eager" decoding="async" src="img/fire-icon.svg" alt="HALT Fire" style="width:48px;height:48px;display:block;margin:0 auto 6px;animation:float 3s ease-in-out infinite;filter:drop-shadow(0 4px 12px rgba(0,0,0,.5))">
 <span class="hero-eye">NSF Certified &middot; PFAS-Free &middot; Government Tested &middot; Made in USA</span>
 <h1>America's Most Complete<br><em>PFAS-Free Fire Safety</em> Solution</h1>
 <p class="hero-lead">HALT Fire is the only brand delivering NSF-certified, government-tested PFAS-free fire suppression across every sector, home, industrial, and professional trades. Powered by patented GreenFire&reg; technology. Zero forever chemicals. Zero compromise.</p>
@@ -1016,7 +1022,7 @@ customerservice@haltfire.com
 <button class="dot" onclick="goSlide(4)" role="tab" aria-selected="false" aria-label="Slide 5"></button>
 <button class="dot" onclick="goSlide(5)" role="tab" aria-selected="false" aria-label="Slide 6"></button>
 </div>
-<button class="hero-prev" onclick="goSlide(cur-1)" aria-label="Previous slide">
+<button class="hero-prev" onclick="goSlide(cur-1)" aria-label="Prev slide">
 <svg viewBox="0 0 24 24"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
 PREV
 </button>
@@ -1041,12 +1047,12 @@ NEXT
 <div class="cert-strip" role="region" aria-label="Certifications">
 <div class="con">
 <div class="cert-strip-inner">
-<button onclick="showCertModal('ul')" class="cert-btn"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2023/04/GreenFire_UL_Classified.jpeg" alt="UL Classified (Multi-Class Foam Wetting Agent)" class="cert-logo"></button>
-<button onclick="showCertModal('nfpa')" class="cert-btn"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2025/03/NFPA-Badge.png" alt="NFPA Individual Member" class="cert-logo"></button>
-<button onclick="showCertModal('nsf')" class="cert-btn"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2022/03/DM-REV-1-NSF-LOGO-P1-e1649111989397.png" alt="NSF Nonfood Compounds P1" class="cert-logo"></button>
-<button onclick="showCertModal('omri')" class="cert-btn"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2020/10/omri-listed-logo.jpg" alt="OMRI Listed For Organic Use" class="cert-logo"></button>
-<button onclick="showCertModal('greenscreen')" class="cert-btn"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2021/04/greenscreen-certified-logo_400_400_s-e1649112024950.png" alt="GreenScreen Certified" class="cert-logo"></button>
-<button onclick="showCertModal('usa')" class="cert-btn"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2022/03/USA.png" alt="Made in USA" class="cert-logo"></button>
+<button onclick="showCertModal('ul')" class="cert-btn"><img loading="lazy" decoding="async" src="img/greenfire-ul-classified.webp" width="401" height="400" alt="UL Classified (Multi-Class Foam Wetting Agent)" class="cert-logo"></button>
+<button onclick="showCertModal('nfpa')" class="cert-btn"><img loading="lazy" decoding="async" src="img/nfpa-badge.webp" width="680" height="680" alt="NFPA Individual Member" class="cert-logo"></button>
+<button onclick="showCertModal('nsf')" class="cert-btn"><img loading="lazy" decoding="async" src="img/dm-rev-1-nsf-logo-p1.webp" width="214" height="178" alt="NSF Nonfood Compounds P1" class="cert-logo"></button>
+<button onclick="showCertModal('omri')" class="cert-btn"><img loading="lazy" decoding="async" src="img/omri-listed-logo.webp" width="510" height="340" alt="OMRI Listed For Organic Use" class="cert-logo"></button>
+<button onclick="showCertModal('greenscreen')" class="cert-btn"><img loading="lazy" decoding="async" src="img/greenscreen-certified-logo-400-400-s.webp" width="180" height="180" alt="GreenScreen Certified" class="cert-logo"></button>
+<button onclick="showCertModal('usa')" class="cert-btn"><img loading="lazy" decoding="async" src="img/usa.webp" width="777" height="610" alt="Made in USA" class="cert-logo"></button>
 </div>
 <p style="font-family:var(--nav);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#999;text-align:center;margin-top:14px;margin-bottom:0">&#9432; Click any certification to learn more</p>
 </div>
@@ -1056,14 +1062,14 @@ NEXT
 <section class="bg-white sec" aria-labelledby="div-heading">
 <div class="con">
 <div class="sh center reveal">
-<span class="eyebrow-flame" aria-hidden="true"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/664edabdd0c0f28f5db049cf/664f0f88f07959f43549db61_Fire%20Icon.svg" alt="">One Company. Three Divisions.</span>
+<span class="eyebrow-flame" aria-hidden="true"><img loading="lazy" decoding="async" src="img/fire-icon.svg" alt="">One Company. Three Divisions.</span>
 <h2 id="div-heading">HALT Fire <em>Product Families</em></h2>
 <p class="lead">From the kitchen to the command center, non-toxic, PFAS-free fire suppression for every application, every industry, every scale.</p>
 </div>
 </div>
 <div class="div-grid stagger">
 <a href="consumer.html" class="div-card c" aria-label="HALT Consumer Division">
-<img src="https://gogreenfire.com/wp-content/uploads/2020/12/AdobeStock_223068772-1500x843.jpeg" alt="HALT Consumer Fire Spray for homes and kitchens" loading="lazy">
+<img src="img/adobestock-223068772.webp" width="1500" height="843" alt="HALT Consumer Fire Spray for homes and kitchens" loading="lazy">
 <div class="div-overlay"></div>
 <div class="div-body">
 <div class="div-tag">HALT Consumer</div>
@@ -1073,7 +1079,7 @@ NEXT
 </div>
 </a>
 <a href="industrial.html" class="div-card i" aria-label="HALT Industrial Division">
-<img src="https://gogreenfire.com/wp-content/uploads/2020/12/firefighter-fire-firefighting-A5P7EBD-1500x843.jpg" alt="HALT Industrial PFAS-free firefighting foam for fire departments" loading="lazy">
+<img src="img/firefighter-fire-firefighting-a5p7ebd.webp" width="1500" height="843" alt="HALT Industrial PFAS-free firefighting foam for fire departments" loading="lazy">
 <div class="div-overlay"></div>
 <div class="div-body">
 <div class="div-tag">HALT Industrial</div>
@@ -1083,7 +1089,7 @@ NEXT
 </div>
 </a>
 <a href="professional.html" class="div-card p" aria-label="HALT Professional Division">
-<img src="https://gogreenfire.com/wp-content/uploads/2020/12/UTILITY-2-1500x843.jpeg" alt="HALT Professional Contractor Series for tradespeople" loading="lazy">
+<img src="img/utility-2.webp" width="1500" height="843" alt="HALT Professional Contractor Series for tradespeople" loading="lazy">
 <div class="div-overlay"></div>
 <div class="div-body">
 <div class="div-tag">HALT Professional</div>
@@ -1099,7 +1105,7 @@ NEXT
 <section class="bg-light sec" aria-labelledby="cons-prod-heading">
 <div class="con">
 <div class="sh center reveal">
-<span class="eyebrow-flame" aria-hidden="true"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/664edabdd0c0f28f5db049cf/664f0f88f07959f43549db61_Fire%20Icon.svg" alt="">HALT Consumer Products</span>
+<span class="eyebrow-flame" aria-hidden="true"><img loading="lazy" decoding="async" src="img/fire-icon.svg" alt="">HALT Consumer Products</span>
 <h2 id="cons-prod-heading">Fire Protection for <em>Every Room</em></h2>
 <p class="lead">HALT consumer sprays cover kitchen fires, grill flare-ups, and lithium-ion battery emergencies. Compact, easy to store, easy to find.</p>
 </div>
@@ -1109,7 +1115,7 @@ NEXT
 <div class="prod-card" style="transition:transform .3s,box-shadow .3s" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 24px 60px rgba(200,255,42,0.25)';this.querySelector('.pc-img').style.opacity='.7';this.querySelector('.pc-img').style.transform='scale(1.05)'" onmouseout="this.style.transform='';this.style.boxShadow='';this.querySelector('.pc-img').style.opacity='.9';this.querySelector('.pc-img').style.transform='scale(1)'">
 <div class="prod-img" style="padding:0;position:relative;overflow:hidden;background:#111;height:300px">
 <div style="position:absolute;bottom:12px;left:16px;z-index:2;font-family:var(--font);font-size:38px;font-weight:900;font-style:italic;text-transform:uppercase;color:rgba(200,255,42,0.2);line-height:1;pointer-events:none;user-select:none">HOUSEHOLD<br>FIRES</div>
-<img loading="lazy" decoding="async" class="pc-img" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/20229163-fe35-bac1-02b4-6c9e3667b0ff.png" alt="HALT! Household fire suppression spray" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.9;transition:transform .5s,opacity .3s">
+<img loading="lazy" decoding="async" class="pc-img" src="img/household-spray.webp" width="804" height="974" alt="HALT! Household fire suppression spray" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.9;transition:transform .5s,opacity .3s">
 </div>
 <div class="prod-body">
 <span style="display:inline-block;background:var(--green);color:#0E0E0E;font-family:var(--nav);font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:1px;padding:4px 12px;border-radius:100px;margin-bottom:10px">Household Fires</span>
@@ -1124,7 +1130,7 @@ NEXT
 <div class="prod-card" style="transition:transform .3s,box-shadow .3s" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 24px 60px rgba(234,79,0,0.3)';this.querySelector('.pc-img').style.opacity='.7';this.querySelector('.pc-img').style.transform='scale(1.05)'" onmouseout="this.style.transform='';this.style.boxShadow='';this.querySelector('.pc-img').style.opacity='.9';this.querySelector('.pc-img').style.transform='scale(1)'">
 <div class="prod-img" style="padding:0;position:relative;overflow:hidden;background:#111;height:300px">
 <div style="position:absolute;bottom:12px;left:16px;z-index:2;font-family:var(--font);font-size:38px;font-weight:900;font-style:italic;text-transform:uppercase;color:rgba(234,79,0,0.25);line-height:1;pointer-events:none;user-select:none">GRILL<br>FIRES</div>
-<img loading="lazy" decoding="async" class="pc-img" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/b11375d1-f8e9-d4eb-03d3-9a4ea0549139.png" alt="HALT! Grill fire suppression spray" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.9;transition:transform .5s,opacity .3s">
+<img loading="lazy" decoding="async" class="pc-img" src="img/grill-spray.webp" width="824" height="964" alt="HALT! Grill fire suppression spray" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.9;transition:transform .5s,opacity .3s">
 </div>
 <div class="prod-body">
 <span style="display:inline-block;background:#EA4F00;color:#fff;font-family:var(--nav);font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:1px;padding:4px 12px;border-radius:100px;margin-bottom:10px">Grill Fires</span>
@@ -1139,7 +1145,7 @@ NEXT
 <div class="prod-card" style="transition:transform .3s,box-shadow .3s" onmouseover="this.style.transform='translateY(-8px)';this.style.boxShadow='0 24px 60px rgba(26,111,255,0.3)';this.querySelector('.pc-img').style.opacity='.7';this.querySelector('.pc-img').style.transform='scale(1.05)'" onmouseout="this.style.transform='';this.style.boxShadow='';this.querySelector('.pc-img').style.opacity='.9';this.querySelector('.pc-img').style.transform='scale(1)'">
 <div class="prod-img" style="padding:0;position:relative;overflow:hidden;background:#111;height:300px">
 <div style="position:absolute;bottom:12px;left:16px;z-index:2;font-family:var(--font);font-size:38px;font-weight:900;font-style:italic;text-transform:uppercase;color:rgba(26,111,255,0.25);line-height:1;pointer-events:none;user-select:none">LITHIUM-ION<br>FIRES</div>
-<img loading="lazy" decoding="async" class="pc-img" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/27e01652-61e0-80d4-c885-9484f7ec5f6e.png" alt="HALT! Li-Ion battery fire suppression spray" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.9;transition:transform .5s,opacity .3s">
+<img loading="lazy" decoding="async" class="pc-img" src="img/li-ion-spray.webp" width="862" height="942" alt="HALT! Li-Ion battery fire suppression spray" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.9;transition:transform .5s,opacity .3s">
 </div>
 <div class="prod-body">
 <span style="display:inline-block;background:#1a6fff;color:#fff;font-family:var(--nav);font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:1px;padding:4px 12px;border-radius:100px;margin-bottom:10px">Lithium-Ion Fires</span>
@@ -1168,14 +1174,14 @@ NEXT
 </div>
 </div>
 <div class="ind-grid">
-<a href="firedept.html" class="ind-card"><img src="https://gogreenfire.com/wp-content/uploads/2020/02/forest-1500x843.jpg" alt="Wildland fire suppression" loading="lazy"><div class="ind-ov"><h4>Wildland</h4></div><div class="ind-popup"><h4>Wildland</h4><p>PFAS-free foam for wildland & forest fire suppression. Works with existing ground equipment. Zero environmental contamination.</p><span class="btn-g" onclick="event.stopPropagation();window.location='firedept.html'">Learn More &rarr;</span></div></a>
-<a href="firedept.html" class="ind-card"><img src="https://gogreenfire.com/wp-content/uploads/2020/10/FD-ENGINE-920x400-1-1500x843.jpg" alt="Municipal fire department" loading="lazy"><div class="ind-ov"><h4>Municipal Fire Dept.</h4></div><div class="ind-popup"><h4>Municipal Fire Dept.</h4><p>Drop-in AFFF replacement for municipal fire departments. Same equipment, zero PFAS, zero reignition. Trusted by departments across the US.</p><span class="btn-g" onclick="event.stopPropagation();window.location='firedept.html'">Learn More &rarr;</span></div></a>
-<a href="industrial.html" class="ind-card"><img src="https://gogreenfire.com/wp-content/uploads/2020/12/firefighter-fire-firefighting-A5P7EBD-1500x843.jpg" alt="Industrial and oil and gas fire suppression" loading="lazy"><div class="ind-ov"><h4>Industrial / Oil &amp; Gas</h4></div><div class="ind-popup"><h4>Industrial / Oil &amp; Gas</h4><p>GFFF for petroleum facilities, refineries, chemical plants, and pipeline operations. DOD, DOE, EPA & FAA tested.</p><span class="btn-g" onclick="event.stopPropagation();window.location='industrial.html'">Learn More &rarr;</span></div></a>
-<a href="industrial.html" class="ind-card"><img src="https://gogreenfire.com/wp-content/uploads/2020/10/helmuts-1500x843.png" alt="Commercial fire protection" loading="lazy"><div class="ind-ov"><h4>Commercial</h4></div><div class="ind-popup"><h4>Commercial</h4><p>Non-toxic fire suppression for commercial facilities, data centers, and warehouses. NSF certified. Zero corrosion to equipment.</p><span class="btn-g" onclick="event.stopPropagation();window.location='industrial.html'">Learn More &rarr;</span></div></a>
-<a href="industrial.html" class="ind-card"><img src="https://gogreenfire.com/wp-content/uploads/2020/10/9623-3f7da378-7882-4a4c-be4a-961c854d2fbf-1500x843.jpg" alt="Urban interface fire protection" loading="lazy"><div class="ind-ov"><h4>Urban Interface</h4></div><div class="ind-popup"><h4>Urban Interface</h4><p>Protection at the boundary of developed land and wildland. HALT works with both structure and wildland protocols.</p><span class="btn-g" onclick="event.stopPropagation();window.location='industrial.html'">Learn More &rarr;</span></div></a>
-<a href="industrial.html" class="ind-card"><img src="https://gogreenfire.com/wp-content/uploads/2020/12/Picture6-1500x843.png" alt="Utilities fire protection" loading="lazy"><div class="ind-ov"><h4>Utilities</h4></div><div class="ind-popup"><h4>Utilities</h4><p>Suppression and pre-treatment for electrical utilities, substations, and transmission lines. Non-conductive, non-corrosive.</p><span class="btn-g" onclick="event.stopPropagation();window.location='industrial.html'">Learn More &rarr;</span></div></a>
-<a href="professional.html" class="ind-card"><img src="https://gogreenfire.com/wp-content/uploads/2020/12/UTILITY-2-1500x843.jpeg" alt="Contractor professional fire protection" loading="lazy"><div class="ind-ov"><h4>Contractor Pro</h4></div><div class="ind-popup"><h4>Contractor Pro</h4><p>OSHA-compliant job site fire protection for welders, HVAC techs, plumbers & roofers. 14oz Suppressor + 32oz Heat Barrier.</p><span class="btn-g" onclick="event.stopPropagation();window.location='professional.html'">Learn More &rarr;</span></div></a>
-<a href="consumer.html" class="ind-card"><img src="https://gogreenfire.com/wp-content/uploads/2020/12/AdobeStock_223068772-1500x843.jpeg" alt="Residential home fire protection" loading="lazy"><div class="ind-ov"><h4>Residential</h4></div><div class="ind-popup"><h4>Residential</h4><p>Kitchen, grill & Li-Ion fire sprays for the home. Non-toxic, NSF food-safe, no training needed. 4-year shelf life.</p><span class="btn-g" onclick="event.stopPropagation();window.location='consumer.html'">Shop Now &rarr;</span></div></a>
+<a href="firedept.html" class="ind-card"><img src="img/forest.webp" width="1500" height="843" alt="Wildland fire suppression" loading="lazy"><div class="ind-ov"><h3>Wildland</h3></div><div class="ind-popup"><h3>Wildland</h3><p>PFAS-free foam for wildland & forest fire suppression. Works with existing ground equipment. Zero environmental contamination.</p><span class="btn-g" onclick="event.stopPropagation();window.location='firedept.html'">Learn More &rarr;</span></div></a>
+<a href="firedept.html" class="ind-card"><img src="img/fd-engine-1.webp" width="1500" height="843" alt="Municipal fire department" loading="lazy"><div class="ind-ov"><h3>Municipal Fire Dept.</h3></div><div class="ind-popup"><h3>Municipal Fire Dept.</h3><p>Drop-in AFFF replacement for municipal fire departments. Same equipment, zero PFAS, zero reignition. Trusted by departments across the US.</p><span class="btn-g" onclick="event.stopPropagation();window.location='firedept.html'">Learn More &rarr;</span></div></a>
+<a href="industrial.html" class="ind-card"><img src="img/firefighter-fire-firefighting-a5p7ebd.webp" width="1500" height="843" alt="Industrial and oil and gas fire suppression" loading="lazy"><div class="ind-ov"><h3>Industrial / Oil &amp; Gas</h3></div><div class="ind-popup"><h3>Industrial / Oil &amp; Gas</h3><p>GFFF for petroleum facilities, refineries, chemical plants, and pipeline operations. DOD, DOE, EPA & FAA tested.</p><span class="btn-g" onclick="event.stopPropagation();window.location='industrial.html'">Learn More &rarr;</span></div></a>
+<a href="industrial.html" class="ind-card"><img src="img/helmuts.webp" width="1500" height="843" alt="Commercial fire protection" loading="lazy"><div class="ind-ov"><h3>Commercial</h3></div><div class="ind-popup"><h3>Commercial</h3><p>Non-toxic fire suppression for commercial facilities, data centers, and warehouses. NSF certified. Zero corrosion to equipment.</p><span class="btn-g" onclick="event.stopPropagation();window.location='industrial.html'">Learn More &rarr;</span></div></a>
+<a href="industrial.html" class="ind-card"><img src="img/9623-3f7da378-7882-4a4c-be4a-961c854d2fbf.webp" width="1500" height="843" alt="Urban interface fire protection" loading="lazy"><div class="ind-ov"><h3>Urban Interface</h3></div><div class="ind-popup"><h3>Urban Interface</h3><p>Protection at the boundary of developed land and wildland. HALT works with both structure and wildland protocols.</p><span class="btn-g" onclick="event.stopPropagation();window.location='industrial.html'">Learn More &rarr;</span></div></a>
+<a href="industrial.html" class="ind-card"><img src="img/picture6.webp" width="1500" height="843" alt="Utilities fire protection" loading="lazy"><div class="ind-ov"><h3>Utilities</h3></div><div class="ind-popup"><h3>Utilities</h3><p>Suppression and pre-treatment for electrical utilities, substations, and transmission lines. Non-conductive, non-corrosive.</p><span class="btn-g" onclick="event.stopPropagation();window.location='industrial.html'">Learn More &rarr;</span></div></a>
+<a href="professional.html" class="ind-card"><img src="img/utility-2.webp" width="1500" height="843" alt="Contractor professional fire protection" loading="lazy"><div class="ind-ov"><h3>Contractor Pro</h3></div><div class="ind-popup"><h3>Contractor Pro</h3><p>OSHA-compliant job site fire protection for welders, HVAC techs, plumbers & roofers. 14oz Suppressor + 32oz Heat Barrier.</p><span class="btn-g" onclick="event.stopPropagation();window.location='professional.html'">Learn More &rarr;</span></div></a>
+<a href="consumer.html" class="ind-card"><img src="img/adobestock-223068772.webp" width="1500" height="843" alt="Residential home fire protection" loading="lazy"><div class="ind-ov"><h3>Residential</h3></div><div class="ind-popup"><h3>Residential</h3><p>Kitchen, grill & Li-Ion fire sprays for the home. Non-toxic, NSF food-safe, no training needed. 4-year shelf life.</p><span class="btn-g" onclick="event.stopPropagation();window.location='consumer.html'">Shop Now &rarr;</span></div></a>
 </div>
 </section>
 
@@ -1184,17 +1190,17 @@ NEXT
 <div class="commit-bg"></div>
 <div class="commit-ov"></div>
 <div class="con commit-inner">
-<div class="section-flame"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/664edabdd0c0f28f5db049cf/664f0f88f07959f43549db61_Fire%20Icon.svg" alt="HALT Fire"></div>
+<div class="section-flame"><img loading="lazy" decoding="async" src="img/fire-icon.svg" alt="HALT Fire"></div>
 <h2 class="reveal">Our Commitment to People &amp; Planet</h2>
 <div class="commit-pills stagger">
-<div class="pill"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2020/01/non-toxic.png" alt="Non-Toxic"><h3>Non-Toxic</h3></div>
-<div class="pill"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2020/01/non-carcinogenic.png" alt="Non-Carcinogenic"><h3>Non-Carcinogenic</h3></div>
-<div class="pill"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2020/01/eco.png" alt="Eco Friendly"><h3>Eco Friendly</h3></div>
-<div class="pill"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2020/01/easy-clean.png" alt="Easy Cleanup"><h3>Easy Cleanup</h3></div>
-<div class="pill"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2020/01/food-safe.png" alt="Food Safe"><h3>Food &amp; Environment Safe</h3></div>
-<div class="pill"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2020/01/non-corrosive.png" alt="Non-Corrosive"><h3>Non-Corrosive</h3></div>
-<div class="pill"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2020/01/surface-angle.png" alt="Any Surface"><h3>Adheres to Any Surface</h3></div>
-<div class="pill"><img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2020/01/not-evaporate.png" alt="Protection"><h3>Protection Will Not Evaporate</h3></div>
+<div class="pill"><img loading="lazy" decoding="async" src="img/non-toxic.png" width="329" height="298" alt="Non-Toxic"><h3>Non-Toxic</h3></div>
+<div class="pill"><img loading="lazy" decoding="async" src="img/non-carcinogenic.png" width="329" height="298" alt="Non-Carcinogenic"><h3>Non-Carcinogenic</h3></div>
+<div class="pill"><img loading="lazy" decoding="async" src="img/eco.png" width="329" height="298" alt="Eco Friendly"><h3>Eco Friendly</h3></div>
+<div class="pill"><img loading="lazy" decoding="async" src="img/easy-clean.png" width="329" height="298" alt="Easy Cleanup"><h3>Easy Cleanup</h3></div>
+<div class="pill"><img loading="lazy" decoding="async" src="img/food-safe.png" width="329" height="298" alt="Food Safe"><h3>Food &amp; Environment Safe</h3></div>
+<div class="pill"><img loading="lazy" decoding="async" src="img/non-corrosive.png" width="329" height="298" alt="Non-Corrosive"><h3>Non-Corrosive</h3></div>
+<div class="pill"><img loading="lazy" decoding="async" src="img/surface-angle.png" width="329" height="298" alt="Any Surface"><h3>Adheres to Any Surface</h3></div>
+<div class="pill"><img loading="lazy" decoding="async" src="img/not-evaporate.png" width="329" height="298" alt="Protection"><h3>Protection Will Not Evaporate</h3></div>
 </div>
 </div>
 </div>
@@ -1203,7 +1209,7 @@ NEXT
 <section class="bg-white sec" aria-labelledby="features-heading">
 <div class="con">
 <div class="sh reveal">
-<span class="eyebrow-flame" aria-hidden="true"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/664edabdd0c0f28f5db049cf/664f0f88f07959f43549db61_Fire%20Icon.svg" alt="">The HALT Difference</span>
+<span class="eyebrow-flame" aria-hidden="true"><img loading="lazy" decoding="async" src="img/fire-icon.svg" alt="">The HALT Difference</span>
 <h2 id="features-heading">What Makes HALT the <em>Safest</em> Choice?</h2>
 <p class="lead">HALT Fire is the fluorine-free, PFAS-free replacement for AFFF and legacy wetting agents. As cancer is now the leading cause of death among firefighters, we are committed to being part of the solution, not the problem.</p>
 </div>
@@ -1223,7 +1229,7 @@ NEXT
 <!-- ACQUISITION SPLIT -->
 <section style="padding:0" aria-labelledby="acq-heading">
 <div class="split">
-<img loading="lazy" decoding="async" class="split-img reveal-left" src="https://gogreenfire.com/wp-content/uploads/2022/03/AdobeStock_392851313-e1681745697201-1300x867.jpeg" alt="HALT Industrial acquisition of GreenFire announced April 2026">
+<img loading="lazy" decoding="async" class="split-img reveal-left" src="img/adobestock-392851313.webp" width="1300" height="867" alt="HALT Industrial acquisition of GreenFire announced April 2026">
 <div class="split-body reveal-right">
 <span class="eyebrow">Official Announcement, April 2026</span>
 <h2 style="font-family:var(--font);font-size:clamp(22px,3vw,36px);color:#fff;text-transform:uppercase;line-height:1.2;margin-bottom:16px">HALT Fire Acquires GreenFire.<br>Launches <em style="color:var(--green);font-style:normal">HALT Industrial.</em></h2>
@@ -1242,12 +1248,12 @@ NEXT
 <section class="bg-light sec" aria-labelledby="ind-prod-heading">
 <div class="con">
 <div class="sh reveal">
-<span class="eyebrow-flame" aria-hidden="true"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/664edabdd0c0f28f5db049cf/664f0f88f07959f43549db61_Fire%20Icon.svg" alt="">HALT Industrial Products</span>
+<span class="eyebrow-flame" aria-hidden="true"><img loading="lazy" decoding="async" src="img/fire-icon.svg" alt="">HALT Industrial Products</span>
 <h2 id="ind-prod-heading">The AFFF Replacement the<br>Industry Has Been <em>Waiting For</em></h2>
 </div>
 <div class="tox-grid">
 <div class="reveal-left">
-<img class="tox-img" src="https://gogreenfire.com/wp-content/uploads/2025/11/Fire-Fighting-Foam-Toxicity-1500x1250.png" alt="Fire Fighting Foam Toxicity Comparison: HALT GFFF vs AFFF vs Traditional Foam" loading="lazy">
+<img class="tox-img" src="img/fire-fighting-foam-toxicity.webp" width="1500" height="1250" alt="Fire Fighting Foam Toxicity Comparison: HALT GFFF vs AFFF vs Traditional Foam" loading="lazy">
 <p style="font-size:12px;color:var(--lt);margin-top:12px;font-family:var(--nav);letter-spacing:1px">FIGURE 1, Third-party toxicity comparison: HALT GFFF vs. AFFF and traditional foam concentrates</p>
 <!-- BAR CHART -->
 <div class="chart-section" id="chart-tox">
@@ -1262,16 +1268,16 @@ NEXT
 </div>
 <div class="reveal-right">
 <p style="font-size:15px;color:var(--muted);line-height:1.9;margin-bottom:28px">PFAS "forever chemicals" found in legacy AFFF foams are linked to cancer, reproductive harm, and permanent environmental contamination. HALT Industrial GFFF delivers equivalent or superior fire suppression performance, with zero PFAS and zero carcinogens.</p>
-<div class="plcard" style="position:relative;overflow:hidden;padding-right:170px"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/45c6c8e7-d8ba-a4cc-3513-3e37c7cec586.png" alt="HALT Industrial GFFF Firefighting Foam" style="position:absolute;right:0;top:0;bottom:0;height:100%;width:160px;object-fit:contain;object-position:center right;pointer-events:none;display:block" width="160" height="200"><span class="plcard-label">HALT Industrial</span><h3>GFFF Firefighting Foam</h3><p>Drop-in AFFF replacement for fire departments and industrial operators. Same equipment, zero PFAS. Tested by DOD, DOE, EPA &amp; FAA. Zero reignition, full suppression.</p><div class="plcard-sz">Available: 5 Gal &middot; 55 Gal Drum &middot; 275 Gal Tote</div></div>
+<div class="plcard" style="position:relative;overflow:hidden;padding-right:170px"><img loading="lazy" decoding="async" src="img/gfff-firefighting-foam.webp" alt="HALT Industrial GFFF Firefighting Foam" style="position:absolute;right:0;top:0;bottom:0;height:100%;width:160px;object-fit:contain;object-position:center right;pointer-events:none;display:block" width="160" height="200"><span class="plcard-label">HALT Industrial</span><h3>GFFF Firefighting Foam</h3><p>Drop-in AFFF replacement for fire departments and industrial operators. Same equipment, zero PFAS. Tested by DOD, DOE, EPA &amp; FAA. Zero reignition, full suppression.</p><div class="plcard-sz">Available: 5 Gal &middot; 55 Gal Drum &middot; 275 Gal Tote</div></div>
 <div class="plcard" style="position:relative;overflow:hidden;padding-right:170px">
-<img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/12831504-a35b-368d-57ce-0cce87ead1c2.png" alt="Multi-Class Foam Wetting Agent" style="position:absolute;right:0;top:0;bottom:0;height:100%;width:160px;object-fit:contain;object-position:center right;pointer-events:none;display:block">
+<img loading="lazy" decoding="async" src="img/multi-class-foam-wetting-agent.webp" width="586" height="460" alt="Multi-Class Foam Wetting Agent" style="position:absolute;right:0;top:0;bottom:0;height:100%;width:160px;object-fit:contain;object-position:center right;pointer-events:none;display:block">
 <span class="plcard-label">HALT Industrial, Class A/B</span>
 <h3>Multi-Class Foam Wetting Agent</h3>
 <p>The flagship HALT Industrial product. PFAS-free, fluorine-free Class A/B wetting agent for structure fires, wildland, and vehicle fires. Non-toxic, non-corrosive to apparatus and pumps. UL Classified for Class A and B, and also effective on all classes of fire, including lithium-ion.</p>
 <div class="plcard-sz">Available: 5 Gal &middot; 55 Gal Drum &middot; 275 Gal Tote</div>
 </div>
 <div class="plcard" style="position:relative;overflow:hidden;padding-right:170px">
-<img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/e52e911a-8163-f903-2681-93af6858d97c.png" alt="HALT Industrial Pro Defense" style="position:absolute;right:0;top:0;bottom:0;height:100%;width:160px;object-fit:contain;object-position:center right;pointer-events:none;display:block">
+<img loading="lazy" decoding="async" src="img/pro-defense.webp" width="552" height="480" alt="HALT Industrial Pro Defense" style="position:absolute;right:0;top:0;bottom:0;height:100%;width:160px;object-fit:contain;object-position:center right;pointer-events:none;display:block">
 <span class="plcard-label">HALT Industrial, Structure &amp; Wildfire Defense</span>
 <h3>Pro Defense</h3>
 <p>Pro Defense is a seasonal fire retardant for buildings and structures. Non-corrosive and transparent, it can be applied directly to building exteriors, decks, fences, pergolas, eaves, and attics. Its surface coating causes sparks and embers to quickly burn out with only a shallow surface char, with added intumescent qualities. Carries an ASTM E84 rating.</p>
@@ -1287,7 +1293,7 @@ NEXT
 <section style="padding:0;background:#000" aria-label="Fire test video and environmental safety">
 <div class="dual">
 <div class="dual-panel">
-<img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2022/05/GreenFire-Fire-Supression-Slider1-1.jpeg" alt="HALT Fire suppression in action: firefighters deploying HALT Industrial GFFF" style="filter:brightness(1.1) saturate(1.1)">
+<img loading="lazy" decoding="async" src="img/greenfire-fire-supression-slider1-1.webp" width="1300" height="867" alt="HALT Fire suppression in action: firefighters deploying HALT Industrial GFFF" style="filter:brightness(1.1) saturate(1.1)">
 <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.85) 0%,rgba(0,0,0,.3) 60%,rgba(0,0,0,.05) 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 32px">
 <span style="font-family:var(--nav);font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--green);display:block;margin-bottom:12px">HALT Industrial</span>
 <h3 style="font-family:var(--font);font-size:28px;color:#fff;text-transform:uppercase;margin-bottom:12px;line-height:1.1">PFAS-Free in the Field</h3>
@@ -1296,7 +1302,7 @@ NEXT
 </div>
 </div>
 <div class="dual-panel">
-<img loading="lazy" decoding="async" src="https://gogreenfire.com/wp-content/uploads/2022/09/earrth-dewdrop-650x433-1-1500x1250.jpeg" alt="HALT Fire environmental safety: PFAS-free, biodegradable, safe for earth and water"">
+<img loading="lazy" decoding="async" src="img/earrth-dewdrop-1.webp" width="1500" height="1250" alt="HALT Fire environmental safety: PFAS-free, biodegradable, safe for earth and water"">
 <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.8) 0%,rgba(0,0,0,.25) 60%,rgba(0,0,0,.05) 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px">
 <span class="eyebrow" style="margin-bottom:12px">100% PFAS-Free</span>
 <h3 style="font-family:var(--font);font-size:30px;color:#fff;text-transform:uppercase;margin-bottom:16px">Safe for People &amp;<br>the Environment</h3>
@@ -1312,16 +1318,16 @@ NEXT
 <span class="eyebrow" style="display:block;margin-bottom:12px">National Media Coverage</span>
 <h2 style="font-family:var(--font);font-size:clamp(28px,3.5vw,44px);color:#fff;text-transform:uppercase;margin-bottom:52px;line-height:1.1">As Seen <em>On</em></h2>
 <div class="media-logo-grid" style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px;max-width:980px;margin:0 auto">
-<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/1934fabc-3274-3e07-e1a9-894e1766c10f.png" alt="FOX News" style="max-width:100%;max-height:46px;object-fit:contain"></div>
-<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/9a1157c4-ae77-930e-b45f-ed4b117f11ca.png" alt="CBS" style="max-width:100%;max-height:46px;object-fit:contain"></div>
-<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/daa54da3-3354-7c8d-c8ed-2b1c4baa5974.png" alt="BET" style="max-width:100%;max-height:46px;object-fit:contain"></div>
-<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/733ad98e-8fa1-5da3-555c-073539a5c225.png" alt="Inside Edition" style="max-width:100%;max-height:46px;object-fit:contain"></div>
-<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:8px 12px;overflow:hidden"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/9c3cd75a-1d14-012c-71fe-ab80a7e9f9e7.png" alt="America's Steals and Deals" style="width:100%;height:100%;object-fit:contain;transform:scale(2.2);transform-origin:center"></div>
-<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/ee5a9dd7-8f05-f69a-5369-3df1e285d66d.png" alt="CNBC" style="max-width:100%;max-height:46px;object-fit:contain"></div>
-<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/6f28f686-042e-2e7a-f98c-4df0148a0884.png" alt="The Wall Street Journal" style="max-width:100%;max-height:46px;object-fit:contain"></div>
-<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/0b574af9-5f13-7db5-932e-6959d42a9595.png" alt="The Washington Post" style="max-width:100%;max-height:46px;object-fit:contain"></div>
-<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/9c607981-fbb3-67ed-ba88-fb3132e8d07a.png" alt="NBC" style="max-width:100%;max-height:46px;object-fit:contain"></div>
-<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/e1fac359-1cf6-9399-7977-153a402e4d57.png" alt="ABC" style="max-width:100%;max-height:46px;object-fit:contain"></div>
+<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="img/press-fox-news.webp" width="1280" height="1280" alt="FOX News" style="max-width:100%;max-height:46px;object-fit:contain"></div>
+<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="img/press-cbs.webp" width="2400" height="870" alt="CBS" style="max-width:100%;max-height:46px;object-fit:contain"></div>
+<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="img/press-bet.webp" width="3840" height="2160" alt="BET" style="max-width:100%;max-height:46px;object-fit:contain"></div>
+<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="img/press-inside-edition.webp" width="1280" height="863" alt="Inside Edition" style="max-width:100%;max-height:46px;object-fit:contain"></div>
+<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:8px 12px;overflow:hidden"><img loading="lazy" decoding="async" src="img/press-americas-steals-and-deals.webp" width="500" height="500" alt="America's Steals and Deals" style="width:100%;height:100%;object-fit:contain;transform:scale(2.2);transform-origin:center"></div>
+<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="img/press-cnbc.webp" width="3840" height="3069" alt="CNBC" style="max-width:100%;max-height:46px;object-fit:contain"></div>
+<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="img/press-wsj.webp" width="3840" height="2160" alt="The Wall Street Journal" style="max-width:100%;max-height:46px;object-fit:contain"></div>
+<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="img/press-washington-post.webp" width="1280" height="200" alt="The Washington Post" style="max-width:100%;max-height:46px;object-fit:contain"></div>
+<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="img/press-nbc.png" width="768" height="512" alt="NBC" style="max-width:100%;max-height:46px;object-fit:contain"></div>
+<div style="background:#fff;height:76px;display:flex;align-items:center;justify-content:center;padding:12px 16px"><img loading="lazy" decoding="async" src="img/press-abc.webp" width="3840" height="2160" alt="ABC" style="max-width:100%;max-height:46px;object-fit:contain"></div>
 </div>
 <p style="font-family:var(--nav);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.62);margin-top:36px">HALT Fire has been featured across national broadcast, print, and digital media</p>
 </div>
@@ -1336,7 +1342,7 @@ NEXT
 <div class="contact-sec" id="home-contact" role="region" aria-label="Contact HALT Fire" style="position:relative;overflow:hidden;background:#0a0a0a">
 
 <!-- giant flame watermark -->
-<img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/664edabdd0c0f28f5db049cf/664f0f88f07959f43549db61_Fire%20Icon.svg" alt="" aria-hidden="true" style="position:absolute;right:-60px;bottom:-40px;width:560px;height:560px;opacity:.06;pointer-events:none;filter:brightness(0) invert(1)">
+<img loading="lazy" decoding="async" src="img/fire-icon.svg" alt="" aria-hidden="true" style="position:absolute;right:-60px;bottom:-40px;width:560px;height:560px;opacity:.06;pointer-events:none;filter:brightness(0) invert(1)">
 
 <!-- left green accent bar -->
 <div style="position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--green)"></div>
@@ -1345,7 +1351,7 @@ NEXT
 <div class="contact-grid">
 <div class="reveal-left">
 <div style="display:inline-flex;align-items:center;gap:10px;margin-bottom:16px">
-<img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/664edabdd0c0f28f5db049cf/664f0f88f07959f43549db61_Fire%20Icon.svg" alt="" style="width:22px;height:22px;filter:none" aria-hidden="true">
+<img loading="lazy" decoding="async" src="img/fire-icon.svg" alt="" style="width:22px;height:22px;filter:none" aria-hidden="true">
 <span class="eyebrow" style="margin-bottom:0">Get In Touch</span>
 </div>
 <h2>Contact <em style="font-style:normal;color:var(--green)">HALT Fire</em></h2>
@@ -1380,6 +1386,7 @@ NEXT
 </select>
 </div>
 <div class="fg"><label for="hf-ms">Message</label><textarea id="hf-ms" name="message" placeholder="Tell us what you need..."></textarea></div>
+<input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <button type="submit" class="btn-sub" data-default-text="">Send Message</button>
 </form>
 </div>
@@ -1392,8 +1399,8 @@ NEXT
 <div class="con">
 <div class="f-grid">
 <div>
-<a href="index.html" class="f-logo" aria-hidden="true"><img loading="lazy" decoding="async" src="https://mcusercontent.com/d9f0645acdcd85eb1ee1a8067/images/8c7f2cbe-39b2-9320-be0b-bb06479a0b8a.png" alt="HALT Fire: Non-Toxic PFAS-Free Fire Suppression Powered by GreenFire Technology"></a>
-<p class="f-tag"><img loading="lazy" decoding="async" src="https://cdn.prod.website-files.com/664edabdd0c0f28f5db049cf/664f0f88f07959f43549db61_Fire%20Icon.svg" alt="" style="width:18px;height:18px;display:inline-block;vertical-align:middle;margin-right:6px;margin-bottom:2px"> 100% PFAS-free fire suppression for consumers, fire departments, contractors, and industrial operators. Powered by patented GreenFire&reg; technology. NSF certified. UL classified (Multi-Class Foam Wetting Agent). Made in USA. &copy; 2026 Prime Safety US Inc.</p>
+<a href="index.html" class="f-logo" aria-hidden="true" tabindex="-1"><img loading="lazy" decoding="async" src="img/halt-fire-logo.webp" width="1982" height="1154" alt="HALT Fire: Non-Toxic PFAS-Free Fire Suppression Powered by GreenFire Technology"></a>
+<p class="f-tag"><img loading="lazy" decoding="async" src="img/fire-icon.svg" alt="" style="width:18px;height:18px;display:inline-block;vertical-align:middle;margin-right:6px;margin-bottom:2px"> 100% PFAS-free fire suppression for consumers, fire departments, contractors, and industrial operators. Powered by patented GreenFire&reg; technology. NSF certified. UL classified (Multi-Class Foam Wetting Agent). Made in USA. &copy; 2026 Prime Safety US Inc.</p>
 <address class="f-addr" style="font-style:normal;font-size:12.5px;color:rgba(255,255,255,.62);line-height:1.7;margin-top:14px"><strong style="color:rgba(255,255,255,.8);font-weight:700">HALT Fire</strong><br>513 Main St, Windermere, FL 34786</address>
 <div class="f-soc">
 <a href="https://www.instagram.com/haltfireofficial" target="_blank" rel="noopener" class="soc" aria-label="HALT Fire Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
@@ -1442,69 +1449,47 @@ NEXT
 <script>
 var certData = {
   ul: {
-    logo: "https://gogreenfire.com/wp-content/uploads/2023/04/GreenFire_UL_Classified.jpeg",
+    logo: "img/greenfire-ul-classified.webp",
     title: "UL Classified: Underwriters Laboratories",
     body: "The HALT Industrial Multi-Class Foam Wetting Agent is UL Classified (UL File EX28775, category Wetting Agents), independently evaluated by Underwriters Laboratories, the most recognized third-party safety certification body in North America. UL Classification confirms the Multi-Class Foam Wetting Agent has been tested against established fire safety performance standards for Class A and Class B fires. Fire departments, procurement officers, and AHJs (Authorities Having Jurisdiction) recognize UL Classification as a baseline requirement for firefighting agents. This is one of the most rigorous independent validations available for wetting agent concentrates.",
     link: "https://www.ul.com"
   },
   nfpa: {
-    logo: "https://gogreenfire.com/wp-content/uploads/2025/03/NFPA-Badge.png",
+    logo: "img/nfpa-badge.webp",
     title: "NFPA Individual Member: National Fire Protection Association",
     body: "HALT Industrial holds NFPA Individual Membership. The NFPA is the global authority on fire safety codes and standards. NFPA 11 governs the application of foam concentrates in firefighting, including proportioning, discharge, and performance requirements. NFPA 18 covers wetting agent concentrates. HALT Industrial GFFF is formulated in alignment with NFPA code requirements, ensuring compliance for fire department procurement and deployment.",
     link: "https://www.nfpa.org"
   },
   nsf: {
-    logo: "https://gogreenfire.com/wp-content/uploads/2022/03/DM-REV-1-NSF-LOGO-P1-e1649111989397.png",
+    logo: "img/dm-rev-1-nsf-logo-p1.webp",
     title: "NSF White Book Registration: Nonfood Compounds Class P1",
     body: "HALT holds NSF White Book Registration (Class P1), making it the first and only fire suppressant in history to be NSF White Book listed for food-safe use. This certification means HALT can be safely deployed in food processing facilities, commercial kitchens, grocery distribution centers, restaurants, and organic farms, with no hazmat cleanup required. Simply rinse with water. NSF Class P1 registration is required by major food retailers, USDA-certified facilities, and food-grade industrial operators.",
     link: "https://www.nsf.org"
   },
   omri: {
-    logo: "https://gogreenfire.com/wp-content/uploads/2020/10/omri-listed-logo.jpg",
+    logo: "img/omri-listed-logo.webp",
     title: "OMRI Listed: Organic Materials Review Institute",
     body: "HALT is OMRI Listed, approved for use in certified organic farming and food production environments. The OMRI seal confirms HALT contains no synthetic materials prohibited under USDA National Organic Program (NOP) standards. OMRI listing makes HALT the only fire suppression product approved for use in organic vineyards, orchards, organic food processing facilities, and certified organic agricultural operations, without risk of losing organic certification.",
     link: "https://www.omri.org"
   },
   greenscreen: {
-    logo: "https://gogreenfire.com/wp-content/uploads/2021/04/greenscreen-certified-logo_400_400_s-e1649112024950.png",
+    logo: "img/greenscreen-certified-logo-400-400-s.webp",
     title: "GreenScreen Certified™: Chemical Hazard Assessment",
     body: "GreenScreen Certified is one of the most rigorous chemical hazard assessment standards in the world. Achieving GreenScreen Certification means every ingredient in HALT has been screened at the molecular level against comprehensive health and environmental benchmarks. HALT's GreenScreen certification confirms zero PFAS, zero phosphorous, zero fluorine, and no known carcinogens, preferred by green building programs (LEED), sustainability procurement teams, municipal environmental compliance departments, and any organization with ESG or chemical transparency commitments.",
     link: "https://www.greenscreenchemicals.org"
   },
   usa: {
-    logo: "https://gogreenfire.com/wp-content/uploads/2022/03/USA.png",
+    logo: "img/usa.webp",
     title: "Made in USA: Formulated, Manufactured &amp; Tested Domestically",
     body: "Every HALT Industrial and HALT Professional product is formulated, manufactured, and quality-tested in the United States under direct oversight at US facilities, never imported or contract-manufactured overseas. Made in USA production means reliable domestic supply chains, rigorous batch-level quality control, and no dependence on foreign chemical manufacturing. For fire departments, municipalities, and government purchasers with Buy American requirements, HALT Industrial is the clear choice.",
     link: "https://haltfire.com/about"
   }
 };
 
-function showCertModal(key) {
-  var d = certData[key];
-  if (!d) return;
-  document.getElementById("cert-modal-logo").src = d.logo;
-  document.getElementById("cert-modal-logo").alt = d.title;
-  document.getElementById("cert-modal-title").textContent = d.title;
-  document.getElementById("cert-modal-body").textContent = d.body;
-  var link = document.getElementById("cert-modal-link");
-  if (key === "usa") {
-    link.style.display = "none";
-  } else {
-    link.style.display = "inline-block";
-    link.href = d.link;
-  }
-  var m = document.getElementById("cert-modal");
-  m.style.display = "flex";
-  document.body.style.overflow = "hidden";
-}
-function closeCertModal() {
-  document.getElementById("cert-modal").style.display = "none";
-  document.body.style.overflow = "";
-}
-document.addEventListener("keydown", function(e){ if(e.key === "Escape") closeCertModal(); });
 </script>
 <script>
 // ===== CERT MODAL =====
+var certReturnFocus = null;
 function showCertModal(key) {
   var d = certData[key]; if (!d) return;
   var m = document.getElementById('cert-modal'); if (!m) return;
@@ -1512,13 +1497,17 @@ function showCertModal(key) {
   m.querySelector('.cm-title').textContent = d.title;
   m.querySelector('.cm-body').textContent = d.body;
   m.querySelector('.cm-link').href = d.link;
+  m.querySelector('.cm-logo').alt = '';
+  certReturnFocus = document.activeElement;
   m.style.display='flex';
   document.body.style.overflow = 'hidden';
+  var cb = m.querySelector('button'); if (cb) cb.focus();
 }
 function closeCertModal() {
   var m = document.getElementById('cert-modal'); if (!m) return;
   m.style.display='none';
   document.body.style.overflow = '';
+  if (certReturnFocus && certReturnFocus.focus) { certReturnFocus.focus(); certReturnFocus = null; }
 }
 document.addEventListener('keydown', function(e) {
   if (e.key === 'Escape') {
@@ -1533,7 +1522,14 @@ var lastScroll = 0;
 var topbarEl = document.getElementById('topbar');
 var navEl = document.getElementById('nav');
 if (navEl) navEl.style.top = '40px';
+var scrollTicking = false;
 window.addEventListener('scroll', function() {
+  if (scrollTicking) return;
+  scrollTicking = true;
+  requestAnimationFrame(onPageScroll);
+}, { passive: true });
+function onPageScroll() {
+  scrollTicking = false;
   var s = window.scrollY;
   var topbarH = 40;
   if (navEl) {
@@ -1549,7 +1545,7 @@ window.addEventListener('scroll', function() {
   document.querySelectorAll('.reveal:not(.visible),.reveal-left:not(.visible),.reveal-right:not(.visible),.stagger:not(.visible)').forEach(function(el) {
     if (el.getBoundingClientRect().top < window.innerHeight * 0.88) el.classList.add('visible');
   });
-});
+}
 
 // ===== MOBILE MENU =====
 function toggleMob() {
@@ -1560,9 +1556,11 @@ function toggleMob() {
   btn.classList.toggle('open');
   btn.setAttribute('aria-expanded', isOpen);
   document.body.style.overflow = isOpen ? 'hidden' : '';
+  if (isOpen) { var c = mob.querySelector('.mob-close'); if (c) c.focus(); } else { btn.focus(); }
 }
 
 // ===== HERO SLIDER (only if slides exist) =====
+var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var slides = document.querySelectorAll('.slide');
 var dots = document.querySelectorAll('.dot');
 var cur = 0;
@@ -1574,10 +1572,12 @@ if (slides.length > 0) {
     if (dots[cur]) { dots[cur].classList.remove('on'); dots[cur].setAttribute('aria-selected','false'); }
     cur = ((n % slides.length) + slides.length) % slides.length;
     window.cur = cur;
+    if (slides[cur].dataset.bg) { slides[cur].style.backgroundImage = "url('" + slides[cur].dataset.bg + "')"; slides[cur].removeAttribute('data-bg'); }
     slides[cur].classList.add('on');
     if (dots[cur]) { dots[cur].classList.add('on'); dots[cur].setAttribute('aria-selected','true'); }
   }
-  setInterval(function(){ goSlide(cur + 1); }, 5000);
+  window.addEventListener('load', function(){ slides.forEach(function(s){ if (s.dataset.bg) { s.style.backgroundImage = "url('" + s.dataset.bg + "')"; s.removeAttribute('data-bg'); } }); });
+  if (!reduceMotion) setInterval(function(){ if (!document.hidden) goSlide(cur + 1); }, 5000);
 } else {
   function goSlide(n) {}
 }
@@ -1598,8 +1598,14 @@ function toggleFaq(el) {
   var item = el.parentElement;
   var wasOpen = item.classList.contains('open');
   document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
-  if (!wasOpen) item.style.display='flex';
+  document.querySelectorAll('.faq-q[aria-expanded]').forEach(function(q){ q.setAttribute('aria-expanded','false'); });
+  if (!wasOpen) { item.classList.add('open'); el.setAttribute('aria-expanded','true'); }
 }
+
+document.querySelectorAll('.faq-q[role="button"]').forEach(function(q){
+  if (!q.hasAttribute('tabindex')) q.setAttribute('tabindex', '0');
+  q.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleFaq(q); } });
+});
 
 // ===== BAR CHARTS =====
 function initCharts() {
@@ -1702,7 +1708,7 @@ function revGo(n) {
 }
 function revNext() { revGo(revCur + 1); }
 function revPrev() { revGo(revCur - 1); }
-if (revTrack) setInterval(function(){ revNext(); }, 6000);
+if (revTrack && !reduceMotion) setInterval(function(){ if (!document.hidden) revNext(); }, 6000);
 
 // ===== SCROLL TO CONTACT =====
 function scrollToContact(pageId, formId) {
