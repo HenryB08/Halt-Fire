@@ -1,0 +1,11 @@
+# GitHub Pages (Jekyll) build settings.
+# Pages are plain HTML with no front matter, so Jekyll copies them unchanged.
+# Internal documentation and tooling stay in the repository but are not
+# published to haltfire.com.
+exclude:
+  - README.md
+  - AUDIT-REPORT.md
+  - SDS-LINK-AUDIT.md
+  - MAINTENANCE.md
+  - OPTIMUS-REPORT.md
+  - scripts/

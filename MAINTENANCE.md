@@ -14,6 +14,7 @@ Static site on GitHub Pages (custom domain via `CNAME`, served through Fastly).
 | `404.html` | Branded not-found page (noindex). Uses root-absolute paths because it is served at any URL. |
 | `scripts/health_check.py` | Site health check (below). |
 | `.github/workflows/site-health.yml` | Runs the check on every push/PR, plus a monthly live check. |
+| `_config.yml` | Keeps internal docs (`*.md` reports, `scripts/`) off the public website. Add new internal files to its `exclude` list. |
 
 Nothing on the site loads from gogreenfire.com, Mailchimp or Webflow any more.
 The only third-party origins are `get.haltfire.com` (Shopify store links and two
